@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T07:19:30.911Z",
+  "fetchedAt": "2026-11-29T20:27:49.079Z",
   "stories": [
     {
       "objectID": "50660180",
@@ -7,7 +7,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "points": 1150
+      "points": 1159
     },
     {
       "objectID": "50603845",
@@ -23,7 +23,7 @@
       "url": "https://construct22.com/",
       "domain": "construct22.com",
       "publishedAt": "2026-11-27T06:44:34.000Z",
-      "points": 734
+      "points": 736
     },
     {
       "objectID": "50647673",
@@ -31,7 +31,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
       "publishedAt": "2026-11-25T21:18:02.000Z",
-      "points": 689
+      "points": 691
     },
     {
       "objectID": "50653477",
@@ -47,7 +47,7 @@
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
       "publishedAt": "2026-11-27T12:54:11.000Z",
-      "points": 360
+      "points": 363
     },
     {
       "objectID": "50630309",
@@ -63,15 +63,7 @@
       "url": "https://diseasescuredbyai.com/",
       "domain": "diseasescuredbyai.com",
       "publishedAt": "2026-11-26T17:16:41.000Z",
-      "points": 325
-    },
-    {
-      "objectID": "50638220",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "domain": "marginalia.nu",
-      "publishedAt": "2026-11-25T03:47:42.000Z",
-      "points": 227
+      "points": 326
     },
     {
       "objectID": "50673521",
@@ -79,7 +71,15 @@
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "domain": "drmahfouz.substack.com",
       "publishedAt": "2026-11-28T01:32:56.000Z",
-      "points": 222
+      "points": 231
+    },
+    {
+      "objectID": "50638220",
+      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+      "domain": "marginalia.nu",
+      "publishedAt": "2026-11-25T03:47:42.000Z",
+      "points": 228
     },
     {
       "objectID": "50669561",
@@ -87,15 +87,15 @@
       "url": "https://thesoapbox.email/archive/3",
       "domain": "thesoapbox.email",
       "publishedAt": "2026-11-27T17:45:31.000Z",
-      "points": 220
+      "points": 221
     },
     {
-      "objectID": "50598961",
-      "title": "AI is becoming a disaster for the climate",
-      "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
-      "domain": "bloodinthemachine.com",
-      "publishedAt": "2026-11-22T12:19:46.000Z",
-      "points": 135
+      "objectID": "50677861",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "points": 141
     },
     {
       "objectID": "50622854",
@@ -106,20 +106,12 @@
       "points": 127
     },
     {
-      "objectID": "50677861",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "domain": "github.com",
-      "publishedAt": "2026-11-28T14:09:39.000Z",
-      "points": 123
-    },
-    {
       "objectID": "50665488",
       "title": "AI on brink of making online security useless, mathematicians fear",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "domain": "thetimes.com",
       "publishedAt": "2026-11-27T11:09:04.000Z",
-      "points": 120
+      "points": 121
     },
     {
       "objectID": "50634734",
@@ -130,20 +122,20 @@
       "points": 91
     },
     {
+      "objectID": "50687817",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "domain": "pequalnp.com",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "points": 90
+    },
+    {
       "objectID": "50671275",
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
       "url": "https://github.com/skeeto/prospero",
       "domain": "github.com",
       "publishedAt": "2026-11-27T20:23:14.000Z",
-      "points": 86
-    },
-    {
-      "objectID": "50602153",
-      "title": "Harvard CS 2881R AI Safety",
-      "url": "https://boazbk.github.io/mltheoryseminar/",
-      "domain": "boazbk.github.io",
-      "publishedAt": "2026-11-22T18:01:54.000Z",
-      "points": 83
+      "points": 88
     },
     {
       "objectID": "50625888",
@@ -154,12 +146,20 @@
       "points": 82
     },
     {
-      "objectID": "50597959",
-      "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "domain": "simonwillison.net",
-      "publishedAt": "2026-11-22T09:57:01.000Z",
-      "points": 81
+      "objectID": "50610830",
+      "title": "Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
+      "domain": "theverge.com",
+      "publishedAt": "2026-11-23T12:41:14.000Z",
+      "points": 79
+    },
+    {
+      "objectID": "50681538",
+      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+      "domain": "chosun.com",
+      "publishedAt": "2026-11-28T20:10:36.000Z",
+      "points": 74
     }
   ]
 }
