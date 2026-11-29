@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T19:57:42.888Z",
+  "fetchedAt": "2026-11-29T07:19:30.911Z",
   "stories": [
     {
       "objectID": "50660180",
@@ -7,7 +7,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "points": 1142
+      "points": 1150
     },
     {
       "objectID": "50603845",
@@ -23,7 +23,7 @@
       "url": "https://construct22.com/",
       "domain": "construct22.com",
       "publishedAt": "2026-11-27T06:44:34.000Z",
-      "points": 727
+      "points": 734
     },
     {
       "objectID": "50647673",
@@ -31,7 +31,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
       "publishedAt": "2026-11-25T21:18:02.000Z",
-      "points": 686
+      "points": 689
     },
     {
       "objectID": "50653477",
@@ -47,7 +47,7 @@
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
       "publishedAt": "2026-11-27T12:54:11.000Z",
-      "points": 356
+      "points": 360
     },
     {
       "objectID": "50630309",
@@ -66,28 +66,12 @@
       "points": 325
     },
     {
-      "objectID": "50680168",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "domain": "cs.stanford.edu",
-      "publishedAt": "2026-11-28T17:53:02.000Z",
-      "points": 265
-    },
-    {
       "objectID": "50638220",
       "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
       "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
       "domain": "marginalia.nu",
       "publishedAt": "2026-11-25T03:47:42.000Z",
-      "points": 226
-    },
-    {
-      "objectID": "50669561",
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "domain": "thesoapbox.email",
-      "publishedAt": "2026-11-27T17:45:31.000Z",
-      "points": 218
+      "points": 227
     },
     {
       "objectID": "50673521",
@@ -95,23 +79,15 @@
       "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
       "domain": "drmahfouz.substack.com",
       "publishedAt": "2026-11-28T01:32:56.000Z",
-      "points": 211
+      "points": 222
     },
     {
-      "objectID": "50595537",
-      "title": "The Mythology of Conscious AI",
-      "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
-      "domain": "noemamag.com",
-      "publishedAt": "2026-11-22T02:10:02.000Z",
-      "points": 181
-    },
-    {
-      "objectID": "50593481",
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "url": "https://www.pandex.io",
-      "domain": "pandex.io",
-      "publishedAt": "2026-11-21T20:47:41.000Z",
-      "points": 141
+      "objectID": "50669561",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "domain": "thesoapbox.email",
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "points": 220
     },
     {
       "objectID": "50598961",
@@ -130,20 +106,20 @@
       "points": 127
     },
     {
+      "objectID": "50677861",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "domain": "github.com",
+      "publishedAt": "2026-11-28T14:09:39.000Z",
+      "points": 123
+    },
+    {
       "objectID": "50665488",
       "title": "AI on brink of making online security useless, mathematicians fear",
       "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
       "domain": "thetimes.com",
       "publishedAt": "2026-11-27T11:09:04.000Z",
-      "points": 119
-    },
-    {
-      "objectID": "50596511",
-      "title": "AI Supply Chain Security: What Canary Tokens Found",
-      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
-      "domain": "dragos.com",
-      "publishedAt": "2026-11-22T05:11:43.000Z",
-      "points": 110
+      "points": 120
     },
     {
       "objectID": "50634734",
@@ -160,6 +136,30 @@
       "domain": "github.com",
       "publishedAt": "2026-11-27T20:23:14.000Z",
       "points": 86
+    },
+    {
+      "objectID": "50602153",
+      "title": "Harvard CS 2881R AI Safety",
+      "url": "https://boazbk.github.io/mltheoryseminar/",
+      "domain": "boazbk.github.io",
+      "publishedAt": "2026-11-22T18:01:54.000Z",
+      "points": 83
+    },
+    {
+      "objectID": "50625888",
+      "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+      "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+      "domain": "philippdubach.com",
+      "publishedAt": "2026-11-24T09:39:50.000Z",
+      "points": 82
+    },
+    {
+      "objectID": "50597959",
+      "title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/",
+      "domain": "simonwillison.net",
+      "publishedAt": "2026-11-22T09:57:01.000Z",
+      "points": 81
     }
   ]
 }
