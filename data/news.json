@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T08:10:22.001Z",
+  "fetchedAt": "2026-12-01T01:55:04.312Z",
   "stories": [
     {
       "objectID": "50660180",
@@ -7,7 +7,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "points": 1163
+      "points": 1171
     },
     {
       "objectID": "50663595",
@@ -15,7 +15,7 @@
       "url": "https://construct22.com/",
       "domain": "construct22.com",
       "publishedAt": "2026-11-27T06:44:34.000Z",
-      "points": 738
+      "points": 741
     },
     {
       "objectID": "50647673",
@@ -23,7 +23,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
       "domain": "theverge.com",
       "publishedAt": "2026-11-25T21:18:02.000Z",
-      "points": 692
+      "points": 694
     },
     {
       "objectID": "50653477",
@@ -31,7 +31,7 @@
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "domain": "techstackups.com",
       "publishedAt": "2026-11-26T09:44:23.000Z",
-      "points": 426
+      "points": 427
     },
     {
       "objectID": "50666375",
@@ -39,7 +39,7 @@
       "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
       "domain": "news.sky.com",
       "publishedAt": "2026-11-27T12:54:11.000Z",
-      "points": 364
+      "points": 365
     },
     {
       "objectID": "50630309",
@@ -56,6 +56,14 @@
       "domain": "diseasescuredbyai.com",
       "publishedAt": "2026-11-26T17:16:41.000Z",
       "points": 326
+    },
+    {
+      "objectID": "50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "domain": "crowdgpt.net",
+      "publishedAt": "2026-11-30T19:48:01.000Z",
+      "points": 302
     },
     {
       "objectID": "50673521",
@@ -79,7 +87,31 @@
       "url": "https://thesoapbox.email/archive/3",
       "domain": "thesoapbox.email",
       "publishedAt": "2026-11-27T17:45:31.000Z",
-      "points": 221
+      "points": 222
+    },
+    {
+      "objectID": "50635246",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "domain": "governor.ny.gov",
+      "publishedAt": "2026-11-24T21:49:50.000Z",
+      "points": 212
+    },
+    {
+      "objectID": "50699176",
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "domain": "geohot.github.io",
+      "publishedAt": "2026-11-30T12:56:40.000Z",
+      "points": 200
+    },
+    {
+      "objectID": "50703573",
+      "title": "No WiFi on British Airways today: SSL certificate expired",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "domain": "twitter.com",
+      "publishedAt": "2026-11-30T18:13:02.000Z",
+      "points": 193
     },
     {
       "objectID": "50677861",
@@ -87,7 +119,7 @@
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "domain": "github.com",
       "publishedAt": "2026-11-28T14:09:39.000Z",
-      "points": 144
+      "points": 148
     },
     {
       "objectID": "50622854",
@@ -96,14 +128,6 @@
       "domain": "davidtemkin.github.io",
       "publishedAt": "2026-11-24T02:36:56.000Z",
       "points": 127
-    },
-    {
-      "objectID": "50635246",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "domain": "governor.ny.gov",
-      "publishedAt": "2026-11-24T21:49:50.000Z",
-      "points": 126
     },
     {
       "objectID": "50665488",
@@ -136,30 +160,6 @@
       "domain": "github.com",
       "publishedAt": "2026-11-27T20:23:14.000Z",
       "points": 89
-    },
-    {
-      "objectID": "50625888",
-      "title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
-      "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
-      "domain": "philippdubach.com",
-      "publishedAt": "2026-11-24T09:39:50.000Z",
-      "points": 82
-    },
-    {
-      "objectID": "50610830",
-      "title": "Amodei reportedly suggested games could pacify masses after AI took their jobs (2015)",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
-      "domain": "theverge.com",
-      "publishedAt": "2026-11-23T12:41:14.000Z",
-      "points": 79
-    },
-    {
-      "objectID": "50681538",
-      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "domain": "chosun.com",
-      "publishedAt": "2026-11-28T20:10:36.000Z",
-      "points": 75
     }
   ]
 }
