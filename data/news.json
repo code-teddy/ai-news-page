@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T02:14:35.678Z",
+  "fetchedAt": "2026-12-03T07:07:10.733Z",
   "stories": [
     {
       "objectID": "50660180",
@@ -7,7 +7,7 @@
       "url": "https://janlukas.blog/posts/ai-self-hosting",
       "domain": "janlukas.blog",
       "publishedAt": "2026-11-26T21:47:45.000Z",
-      "points": 1175
+      "points": 1179
     },
     {
       "objectID": "50663595",
@@ -15,15 +15,15 @@
       "url": "https://construct22.com/",
       "domain": "construct22.com",
       "publishedAt": "2026-11-27T06:44:34.000Z",
-      "points": 745
+      "points": 747
     },
     {
-      "objectID": "50647673",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "domain": "theverge.com",
-      "publishedAt": "2026-11-25T21:18:02.000Z",
-      "points": 695
+      "objectID": "50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "domain": "lists.zx2c4.com",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "points": 670
     },
     {
       "objectID": "50705136",
@@ -31,7 +31,23 @@
       "url": "https://www.crowdgpt.net/",
       "domain": "crowdgpt.net",
       "publishedAt": "2026-11-30T19:48:01.000Z",
-      "points": 587
+      "points": 596
+    },
+    {
+      "objectID": "50729515",
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "domain": "eugenrochko.com",
+      "publishedAt": "2026-12-02T14:34:39.000Z",
+      "points": 478
+    },
+    {
+      "objectID": "50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "publishedAt": "2026-12-02T01:56:11.000Z",
+      "points": 450
     },
     {
       "objectID": "50653477",
@@ -39,7 +55,7 @@
       "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
       "domain": "techstackups.com",
       "publishedAt": "2026-11-26T09:44:23.000Z",
-      "points": 427
+      "points": 429
     },
     {
       "objectID": "50666375",
@@ -48,6 +64,14 @@
       "domain": "news.sky.com",
       "publishedAt": "2026-11-27T12:54:11.000Z",
       "points": 365
+    },
+    {
+      "objectID": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "publishedAt": "2026-12-02T11:52:13.000Z",
+      "points": 361
     },
     {
       "objectID": "50657307",
@@ -63,7 +87,23 @@
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "domain": "geohot.github.io",
       "publishedAt": "2026-11-30T12:56:40.000Z",
-      "points": 265
+      "points": 274
+    },
+    {
+      "objectID": "50718594",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "domain": "quantamagazine.org",
+      "publishedAt": "2026-12-01T18:05:55.000Z",
+      "points": 264
+    },
+    {
+      "objectID": "50713966",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "domain": "lkml.iu.edu",
+      "publishedAt": "2026-12-01T12:13:00.000Z",
+      "points": 236
     },
     {
       "objectID": "50673521",
@@ -74,12 +114,20 @@
       "points": 235
     },
     {
-      "objectID": "50638220",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "domain": "marginalia.nu",
-      "publishedAt": "2026-11-25T03:47:42.000Z",
-      "points": 228
+      "objectID": "50729675",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
+      "publishedAt": "2026-12-02T14:48:05.000Z",
+      "points": 225
+    },
+    {
+      "objectID": "50703573",
+      "title": "No WiFi on British Airways today: SSL certificate expired",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "domain": "twitter.com",
+      "publishedAt": "2026-11-30T18:13:02.000Z",
+      "points": 225
     },
     {
       "objectID": "50669561",
@@ -90,20 +138,20 @@
       "points": 222
     },
     {
-      "objectID": "50703573",
-      "title": "No WiFi on British Airways today: SSL certificate expired",
-      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "domain": "twitter.com",
-      "publishedAt": "2026-11-30T18:13:02.000Z",
-      "points": 221
+      "objectID": "50687515",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "domain": "m17project.org",
+      "publishedAt": "2026-11-29T12:59:16.000Z",
+      "points": 207
     },
     {
-      "objectID": "50713966",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "domain": "lkml.iu.edu",
-      "publishedAt": "2026-12-01T12:13:00.000Z",
-      "points": 216
+      "objectID": "50730923",
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "domain": "anil.recoil.org",
+      "publishedAt": "2026-12-02T16:04:33.000Z",
+      "points": 154
     },
     {
       "objectID": "50677861",
@@ -111,55 +159,7 @@
       "url": "https://github.com/RiccardoSottini/AffrescoUI",
       "domain": "github.com",
       "publishedAt": "2026-11-28T14:09:39.000Z",
-      "points": 150
-    },
-    {
-      "objectID": "50665488",
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "domain": "thetimes.com",
-      "publishedAt": "2026-11-27T11:09:04.000Z",
-      "points": 121
-    },
-    {
-      "objectID": "50687515",
-      "title": "TCP/IP over the air with LinHT",
-      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
-      "domain": "m17project.org",
-      "publishedAt": "2026-11-29T12:59:16.000Z",
-      "points": 121
-    },
-    {
-      "objectID": "50687817",
-      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "url": "https://pequalnp.com/pnp",
-      "domain": "pequalnp.com",
-      "publishedAt": "2026-11-29T13:43:04.000Z",
-      "points": 94
-    },
-    {
-      "objectID": "50671275",
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "domain": "github.com",
-      "publishedAt": "2026-11-27T20:23:14.000Z",
-      "points": 89
-    },
-    {
-      "objectID": "50718594",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "domain": "quantamagazine.org",
-      "publishedAt": "2026-12-01T18:05:55.000Z",
-      "points": 89
-    },
-    {
-      "objectID": "50708911",
-      "title": "GPT-6 Astra sabotages AI safety efforts",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-      "domain": "openai.com",
-      "publishedAt": "2026-12-01T00:22:15.000Z",
-      "points": 89
+      "points": 153
     }
   ]
 }
