@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T07:52:11.354Z",
+  "fetchedAt": "2026-12-04T20:45:14.392Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -7,7 +7,15 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 988
+      "points": 992
+    },
+    {
+      "objectID": "50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
+      "points": 822
     },
     {
       "objectID": "50705136",
@@ -15,7 +23,7 @@
       "url": "https://www.crowdgpt.net/",
       "domain": "crowdgpt.net",
       "publishedAt": "2026-11-30T19:48:01.000Z",
-      "points": 597
+      "points": 598
     },
     {
       "objectID": "50742477",
@@ -23,6 +31,14 @@
       "url": "https://ai-killchain.airwars.org",
       "domain": "ai-killchain.airwars.org",
       "publishedAt": "2026-12-03T08:18:38.000Z",
+      "points": 546
+    },
+    {
+      "objectID": "50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "domain": "an.dywa.ng",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
       "points": 539
     },
     {
@@ -31,15 +47,15 @@
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
       "publishedAt": "2026-12-02T14:34:39.000Z",
-      "points": 494
+      "points": 497
     },
     {
-      "objectID": "50754860",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 478
+      "objectID": "50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "domain": "reddit.com",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "points": 493
     },
     {
       "objectID": "50724017",
@@ -47,7 +63,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "domain": "simonwillison.net",
       "publishedAt": "2026-12-02T01:56:11.000Z",
-      "points": 464
+      "points": 470
     },
     {
       "objectID": "50727922",
@@ -55,15 +71,23 @@
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "domain": "zmievsa.org",
       "publishedAt": "2026-12-02T11:52:13.000Z",
-      "points": 430
+      "points": 441
     },
     {
-      "objectID": "50666375",
-      "title": "US Air Force's cloud computing platform hacked",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-      "domain": "news.sky.com",
-      "publishedAt": "2026-11-27T12:54:11.000Z",
-      "points": 365
+      "objectID": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "points": 357
+    },
+    {
+      "objectID": "50756365",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "domain": "futurism.com",
+      "publishedAt": "2026-12-04T04:14:12.000Z",
+      "points": 349
     },
     {
       "objectID": "50699176",
@@ -79,7 +103,7 @@
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "domain": "quantamagazine.org",
       "publishedAt": "2026-12-01T18:05:55.000Z",
-      "points": 269
+      "points": 271
     },
     {
       "objectID": "50752383",
@@ -87,7 +111,7 @@
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
       "domain": "eastsidewatch.com",
       "publishedAt": "2026-12-03T20:58:47.000Z",
-      "points": 246
+      "points": 257
     },
     {
       "objectID": "50713966",
@@ -95,7 +119,7 @@
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "domain": "lkml.iu.edu",
       "publishedAt": "2026-12-01T12:13:00.000Z",
-      "points": 243
+      "points": 245
     },
     {
       "objectID": "50729675",
@@ -103,7 +127,7 @@
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
       "domain": "gamemaker.io",
       "publishedAt": "2026-12-02T14:48:05.000Z",
-      "points": 242
+      "points": 243
     },
     {
       "objectID": "50673521",
@@ -119,15 +143,7 @@
       "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
       "domain": "twitter.com",
       "publishedAt": "2026-11-30T18:13:02.000Z",
-      "points": 227
-    },
-    {
-      "objectID": "50669561",
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "domain": "thesoapbox.email",
-      "publishedAt": "2026-11-27T17:45:31.000Z",
-      "points": 223
+      "points": 228
     },
     {
       "objectID": "50687515",
@@ -143,23 +159,7 @@
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "domain": "cottageindustry.ai",
       "publishedAt": "2026-12-02T18:22:32.000Z",
-      "points": 189
-    },
-    {
-      "objectID": "50730923",
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "domain": "anil.recoil.org",
-      "publishedAt": "2026-12-02T16:04:33.000Z",
-      "points": 162
-    },
-    {
-      "objectID": "50677861",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "domain": "github.com",
-      "publishedAt": "2026-11-28T14:09:39.000Z",
-      "points": 153
+      "points": 192
     }
   ]
 }
