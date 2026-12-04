@@ -1,29 +1,13 @@
 {
-  "fetchedAt": "2026-12-03T07:07:10.733Z",
+  "fetchedAt": "2026-12-04T07:52:11.354Z",
   "stories": [
-    {
-      "objectID": "50660180",
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "domain": "janlukas.blog",
-      "publishedAt": "2026-11-26T21:47:45.000Z",
-      "points": 1179
-    },
-    {
-      "objectID": "50663595",
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "domain": "construct22.com",
-      "publishedAt": "2026-11-27T06:44:34.000Z",
-      "points": 747
-    },
     {
       "objectID": "50736464",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 670
+      "points": 988
     },
     {
       "objectID": "50705136",
@@ -31,7 +15,15 @@
       "url": "https://www.crowdgpt.net/",
       "domain": "crowdgpt.net",
       "publishedAt": "2026-11-30T19:48:01.000Z",
-      "points": 596
+      "points": 597
+    },
+    {
+      "objectID": "50742477",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "domain": "ai-killchain.airwars.org",
+      "publishedAt": "2026-12-03T08:18:38.000Z",
+      "points": 539
     },
     {
       "objectID": "50729515",
@@ -39,6 +31,14 @@
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
       "publishedAt": "2026-12-02T14:34:39.000Z",
+      "points": 494
+    },
+    {
+      "objectID": "50754860",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "domain": "drawsolve.com",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
       "points": 478
     },
     {
@@ -47,15 +47,15 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "domain": "simonwillison.net",
       "publishedAt": "2026-12-02T01:56:11.000Z",
-      "points": 450
+      "points": 464
     },
     {
-      "objectID": "50653477",
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "domain": "techstackups.com",
-      "publishedAt": "2026-11-26T09:44:23.000Z",
-      "points": 429
+      "objectID": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "publishedAt": "2026-12-02T11:52:13.000Z",
+      "points": 430
     },
     {
       "objectID": "50666375",
@@ -66,28 +66,12 @@
       "points": 365
     },
     {
-      "objectID": "50727922",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "publishedAt": "2026-12-02T11:52:13.000Z",
-      "points": 361
-    },
-    {
-      "objectID": "50657307",
-      "title": "Tracking Diseases Cured by AI",
-      "url": "https://diseasescuredbyai.com/",
-      "domain": "diseasescuredbyai.com",
-      "publishedAt": "2026-11-26T17:16:41.000Z",
-      "points": 326
-    },
-    {
       "objectID": "50699176",
       "title": "AI is now smarter than me",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "domain": "geohot.github.io",
       "publishedAt": "2026-11-30T12:56:40.000Z",
-      "points": 274
+      "points": 277
     },
     {
       "objectID": "50718594",
@@ -95,7 +79,15 @@
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "domain": "quantamagazine.org",
       "publishedAt": "2026-12-01T18:05:55.000Z",
-      "points": 264
+      "points": 269
+    },
+    {
+      "objectID": "50752383",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "domain": "eastsidewatch.com",
+      "publishedAt": "2026-12-03T20:58:47.000Z",
+      "points": 246
     },
     {
       "objectID": "50713966",
@@ -103,7 +95,15 @@
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "domain": "lkml.iu.edu",
       "publishedAt": "2026-12-01T12:13:00.000Z",
-      "points": 236
+      "points": 243
+    },
+    {
+      "objectID": "50729675",
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "domain": "gamemaker.io",
+      "publishedAt": "2026-12-02T14:48:05.000Z",
+      "points": 242
     },
     {
       "objectID": "50673521",
@@ -114,20 +114,12 @@
       "points": 235
     },
     {
-      "objectID": "50729675",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "publishedAt": "2026-12-02T14:48:05.000Z",
-      "points": 225
-    },
-    {
       "objectID": "50703573",
       "title": "No WiFi on British Airways today: SSL certificate expired",
       "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
       "domain": "twitter.com",
       "publishedAt": "2026-11-30T18:13:02.000Z",
-      "points": 225
+      "points": 227
     },
     {
       "objectID": "50669561",
@@ -135,7 +127,7 @@
       "url": "https://thesoapbox.email/archive/3",
       "domain": "thesoapbox.email",
       "publishedAt": "2026-11-27T17:45:31.000Z",
-      "points": 222
+      "points": 223
     },
     {
       "objectID": "50687515",
@@ -146,12 +138,20 @@
       "points": 207
     },
     {
+      "objectID": "50733215",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "domain": "cottageindustry.ai",
+      "publishedAt": "2026-12-02T18:22:32.000Z",
+      "points": 189
+    },
+    {
       "objectID": "50730923",
       "title": "AI 'prepping' for the medium term",
       "url": "https://anil.recoil.org/notes/ai-prepping",
       "domain": "anil.recoil.org",
       "publishedAt": "2026-12-02T16:04:33.000Z",
-      "points": 154
+      "points": 162
     },
     {
       "objectID": "50677861",
