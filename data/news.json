@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T07:38:49.100Z",
+  "fetchedAt": "2026-12-05T20:25:24.488Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -7,7 +7,7 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 998
+      "points": 1000
     },
     {
       "objectID": "50762585",
@@ -15,7 +15,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 859
+      "points": 972
     },
     {
       "objectID": "50754860",
@@ -23,7 +23,23 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
       "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 849
+      "points": 864
+    },
+    {
+      "objectID": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "points": 671
+    },
+    {
+      "objectID": "50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "domain": "reddit.com",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "points": 610
     },
     {
       "objectID": "50705136",
@@ -34,28 +50,12 @@
       "points": 598
     },
     {
-      "objectID": "50760520",
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "domain": "reddit.com",
-      "publishedAt": "2026-12-04T13:35:38.000Z",
-      "points": 589
-    },
-    {
-      "objectID": "50757517",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 552
-    },
-    {
       "objectID": "50742477",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org",
       "domain": "ai-killchain.airwars.org",
       "publishedAt": "2026-12-03T08:18:38.000Z",
-      "points": 546
+      "points": 547
     },
     {
       "objectID": "50729515",
@@ -79,7 +79,7 @@
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
       "domain": "zmievsa.org",
       "publishedAt": "2026-12-02T11:52:13.000Z",
-      "points": 445
+      "points": 448
     },
     {
       "objectID": "50756365",
@@ -87,7 +87,7 @@
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "domain": "futurism.com",
       "publishedAt": "2026-12-04T04:14:12.000Z",
-      "points": 362
+      "points": 367
     },
     {
       "objectID": "50699176",
@@ -114,12 +114,20 @@
       "points": 263
     },
     {
+      "objectID": "50769052",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "domain": "andonlabs.com",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "points": 255
+    },
+    {
       "objectID": "50713966",
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
       "domain": "lkml.iu.edu",
       "publishedAt": "2026-12-01T12:13:00.000Z",
-      "points": 246
+      "points": 248
     },
     {
       "objectID": "50729675",
@@ -151,15 +159,7 @@
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "domain": "cottageindustry.ai",
       "publishedAt": "2026-12-02T18:22:32.000Z",
-      "points": 194
-    },
-    {
-      "objectID": "50730923",
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "domain": "anil.recoil.org",
-      "publishedAt": "2026-12-02T16:04:33.000Z",
-      "points": 162
+      "points": 197
     }
   ]
 }
