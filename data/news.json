@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T20:25:24.488Z",
+  "fetchedAt": "2026-12-06T07:26:12.327Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -7,7 +7,7 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 1000
+      "points": 1001
     },
     {
       "objectID": "50762585",
@@ -15,7 +15,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 972
+      "points": 986
     },
     {
       "objectID": "50754860",
@@ -23,7 +23,7 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
       "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 864
+      "points": 872
     },
     {
       "objectID": "50757517",
@@ -31,7 +31,7 @@
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "domain": "noemamag.com",
       "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 671
+      "points": 699
     },
     {
       "objectID": "50760520",
@@ -39,7 +39,7 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "domain": "reddit.com",
       "publishedAt": "2026-12-04T13:35:38.000Z",
-      "points": 610
+      "points": 613
     },
     {
       "objectID": "50705136",
@@ -71,7 +71,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "domain": "simonwillison.net",
       "publishedAt": "2026-12-02T01:56:11.000Z",
-      "points": 470
+      "points": 472
     },
     {
       "objectID": "50727922",
@@ -87,7 +87,7 @@
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "domain": "futurism.com",
       "publishedAt": "2026-12-04T04:14:12.000Z",
-      "points": 367
+      "points": 371
     },
     {
       "objectID": "50699176",
@@ -106,20 +106,20 @@
       "points": 271
     },
     {
-      "objectID": "50752383",
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "domain": "eastsidewatch.com",
-      "publishedAt": "2026-12-03T20:58:47.000Z",
-      "points": 263
-    },
-    {
       "objectID": "50769052",
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
       "url": "https://andonlabs.com/evals/mmm-bench",
       "domain": "andonlabs.com",
       "publishedAt": "2026-12-05T01:02:50.000Z",
-      "points": 255
+      "points": 270
+    },
+    {
+      "objectID": "50752383",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "domain": "eastsidewatch.com",
+      "publishedAt": "2026-12-03T20:58:47.000Z",
+      "points": 264
     },
     {
       "objectID": "50713966",
@@ -159,7 +159,7 @@
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
       "domain": "cottageindustry.ai",
       "publishedAt": "2026-12-02T18:22:32.000Z",
-      "points": 197
+      "points": 198
     }
   ]
 }
