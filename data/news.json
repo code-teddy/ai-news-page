@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T07:59:58.173Z",
+  "fetchedAt": "2026-12-08T01:55:47.380Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -7,7 +7,7 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "domain": "lists.zx2c4.com",
       "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 1005
+      "points": 1008
     },
     {
       "objectID": "50762585",
@@ -15,7 +15,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 997
+      "points": 1004
     },
     {
       "objectID": "50754860",
@@ -23,7 +23,7 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
       "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 880
+      "points": 885
     },
     {
       "objectID": "50757517",
@@ -31,7 +31,7 @@
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "domain": "noemamag.com",
       "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 721
+      "points": 731
     },
     {
       "objectID": "50760520",
@@ -39,15 +39,7 @@
       "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
       "domain": "reddit.com",
       "publishedAt": "2026-12-04T13:35:38.000Z",
-      "points": 622
-    },
-    {
-      "objectID": "50705136",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "domain": "crowdgpt.net",
-      "publishedAt": "2026-11-30T19:48:01.000Z",
-      "points": 598
+      "points": 627
     },
     {
       "objectID": "50742477",
@@ -55,7 +47,7 @@
       "url": "https://ai-killchain.airwars.org",
       "domain": "ai-killchain.airwars.org",
       "publishedAt": "2026-12-03T08:18:38.000Z",
-      "points": 548
+      "points": 549
     },
     {
       "objectID": "50729515",
@@ -63,7 +55,7 @@
       "url": "https://eugenrochko.com/robots",
       "domain": "eugenrochko.com",
       "publishedAt": "2026-12-02T14:34:39.000Z",
-      "points": 498
+      "points": 501
     },
     {
       "objectID": "50724017",
@@ -71,23 +63,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "domain": "simonwillison.net",
       "publishedAt": "2026-12-02T01:56:11.000Z",
-      "points": 473
-    },
-    {
-      "objectID": "50727922",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "publishedAt": "2026-12-02T11:52:13.000Z",
-      "points": 451
-    },
-    {
-      "objectID": "50756365",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "domain": "futurism.com",
-      "publishedAt": "2026-12-04T04:14:12.000Z",
-      "points": 372
+      "points": 474
     },
     {
       "objectID": "50787397",
@@ -95,7 +71,23 @@
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-06T20:29:13.000Z",
-      "points": 284
+      "points": 472
+    },
+    {
+      "objectID": "50727922",
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "domain": "zmievsa.org",
+      "publishedAt": "2026-12-02T11:52:13.000Z",
+      "points": 454
+    },
+    {
+      "objectID": "50756365",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "domain": "futurism.com",
+      "publishedAt": "2026-12-04T04:14:12.000Z",
+      "points": 373
     },
     {
       "objectID": "50769052",
@@ -103,15 +95,7 @@
       "url": "https://andonlabs.com/evals/mmm-bench",
       "domain": "andonlabs.com",
       "publishedAt": "2026-12-05T01:02:50.000Z",
-      "points": 284
-    },
-    {
-      "objectID": "50699176",
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "domain": "geohot.github.io",
-      "publishedAt": "2026-11-30T12:56:40.000Z",
-      "points": 278
+      "points": 289
     },
     {
       "objectID": "50718594",
@@ -119,7 +103,7 @@
       "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
       "domain": "quantamagazine.org",
       "publishedAt": "2026-12-01T18:05:55.000Z",
-      "points": 272
+      "points": 273
     },
     {
       "objectID": "50752383",
@@ -146,12 +130,12 @@
       "points": 243
     },
     {
-      "objectID": "50703573",
-      "title": "No WiFi on British Airways today: SSL certificate expired",
-      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
-      "domain": "twitter.com",
-      "publishedAt": "2026-11-30T18:13:02.000Z",
-      "points": 228
+      "objectID": "50792109",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "domain": "vitalik.eth.limo",
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "points": 238
     },
     {
       "objectID": "50777949",
@@ -159,7 +143,23 @@
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "domain": "latinamericanpost.com",
       "publishedAt": "2026-12-05T21:20:56.000Z",
-      "points": 203
+      "points": 206
+    },
+    {
+      "objectID": "50733215",
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "domain": "cottageindustry.ai",
+      "publishedAt": "2026-12-02T18:22:32.000Z",
+      "points": 202
+    },
+    {
+      "objectID": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
+      "points": 173
     }
   ]
 }
