@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T01:55:47.380Z",
+  "fetchedAt": "2026-12-08T18:15:38.610Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -15,7 +15,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 1004
+      "points": 1005
     },
     {
       "objectID": "50754860",
@@ -23,7 +23,7 @@
       "url": "https://drawsolve.com/blog/building-with-ai",
       "domain": "drawsolve.com",
       "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 885
+      "points": 889
     },
     {
       "objectID": "50757517",
@@ -31,7 +31,7 @@
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "domain": "noemamag.com",
       "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 731
+      "points": 739
     },
     {
       "objectID": "50760520",
@@ -58,20 +58,28 @@
       "points": 501
     },
     {
-      "objectID": "50724017",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "domain": "simonwillison.net",
-      "publishedAt": "2026-12-02T01:56:11.000Z",
-      "points": 474
-    },
-    {
       "objectID": "50787397",
       "title": "NSA weighing restrictions on AI-powered cryptography work",
       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-06T20:29:13.000Z",
-      "points": 472
+      "points": 478
+    },
+    {
+      "objectID": "50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "domain": "simonwillison.net",
+      "publishedAt": "2026-12-02T01:56:11.000Z",
+      "points": 476
+    },
+    {
+      "objectID": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
+      "points": 469
     },
     {
       "objectID": "50727922",
@@ -87,7 +95,7 @@
       "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
       "domain": "futurism.com",
       "publishedAt": "2026-12-04T04:14:12.000Z",
-      "points": 373
+      "points": 374
     },
     {
       "objectID": "50769052",
@@ -98,14 +106,6 @@
       "points": 289
     },
     {
-      "objectID": "50718594",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "domain": "quantamagazine.org",
-      "publishedAt": "2026-12-01T18:05:55.000Z",
-      "points": 273
-    },
-    {
       "objectID": "50752383",
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
@@ -114,12 +114,12 @@
       "points": 265
     },
     {
-      "objectID": "50713966",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "domain": "lkml.iu.edu",
-      "publishedAt": "2026-12-01T12:13:00.000Z",
-      "points": 248
+      "objectID": "50792109",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "domain": "vitalik.eth.limo",
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "points": 257
     },
     {
       "objectID": "50729675",
@@ -128,14 +128,6 @@
       "domain": "gamemaker.io",
       "publishedAt": "2026-12-02T14:48:05.000Z",
       "points": 243
-    },
-    {
-      "objectID": "50792109",
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "domain": "vitalik.eth.limo",
-      "publishedAt": "2026-12-07T07:08:03.000Z",
-      "points": 238
     },
     {
       "objectID": "50777949",
@@ -154,12 +146,20 @@
       "points": 202
     },
     {
-      "objectID": "50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 173
+      "objectID": "50730923",
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "domain": "anil.recoil.org",
+      "publishedAt": "2026-12-02T16:04:33.000Z",
+      "points": 162
+    },
+    {
+      "objectID": "50773867",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "domain": "journals.sagepub.com",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "points": 154
     }
   ]
 }
