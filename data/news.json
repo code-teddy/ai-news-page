@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T03:44:51.120Z",
+  "fetchedAt": "2026-12-09T20:48:46.573Z",
   "stories": [
     {
       "objectID": "50736464",
@@ -15,7 +15,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 1006
+      "points": 1007
     },
     {
       "objectID": "50754860",
@@ -31,7 +31,15 @@
       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "domain": "noemamag.com",
       "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 740
+      "points": 743
+    },
+    {
+      "objectID": "50822944",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-09T14:23:33.000Z",
+      "points": 679
     },
     {
       "objectID": "50760520",
@@ -42,20 +50,20 @@
       "points": 627
     },
     {
+      "objectID": "50810899",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "points": 597
+    },
+    {
       "objectID": "50742477",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org",
       "domain": "ai-killchain.airwars.org",
       "publishedAt": "2026-12-03T08:18:38.000Z",
-      "points": 549
-    },
-    {
-      "objectID": "50729515",
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "domain": "eugenrochko.com",
-      "publishedAt": "2026-12-02T14:34:39.000Z",
-      "points": 501
+      "points": 550
     },
     {
       "objectID": "50796504",
@@ -63,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 481
+      "points": 498
     },
     {
       "objectID": "50787397",
@@ -74,12 +82,12 @@
       "points": 479
     },
     {
-      "objectID": "50727922",
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "domain": "zmievsa.org",
-      "publishedAt": "2026-12-02T11:52:13.000Z",
-      "points": 454
+      "objectID": "50812260",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-08T18:25:27.000Z",
+      "points": 470
     },
     {
       "objectID": "50756365",
@@ -88,14 +96,6 @@
       "domain": "futurism.com",
       "publishedAt": "2026-12-04T04:14:12.000Z",
       "points": 375
-    },
-    {
-      "objectID": "50810899",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "domain": "openrouter.ai",
-      "publishedAt": "2026-12-08T17:00:16.000Z",
-      "points": 348
     },
     {
       "objectID": "50769052",
@@ -119,15 +119,7 @@
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "domain": "vitalik.eth.limo",
       "publishedAt": "2026-12-07T07:08:03.000Z",
-      "points": 263
-    },
-    {
-      "objectID": "50729675",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "domain": "gamemaker.io",
-      "publishedAt": "2026-12-02T14:48:05.000Z",
-      "points": 243
+      "points": 264
     },
     {
       "objectID": "50777949",
@@ -138,28 +130,36 @@
       "points": 206
     },
     {
-      "objectID": "50733215",
-      "title": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "domain": "cottageindustry.ai",
-      "publishedAt": "2026-12-02T18:22:32.000Z",
-      "points": 202
-    },
-    {
-      "objectID": "50730923",
-      "title": "AI 'prepping' for the medium term",
-      "url": "https://anil.recoil.org/notes/ai-prepping",
-      "domain": "anil.recoil.org",
-      "publishedAt": "2026-12-02T16:04:33.000Z",
-      "points": 162
-    },
-    {
       "objectID": "50773867",
       "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
       "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
       "domain": "journals.sagepub.com",
       "publishedAt": "2026-12-05T14:23:49.000Z",
       "points": 154
+    },
+    {
+      "objectID": "50798847",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "domain": "thecityreporter.nyc",
+      "publishedAt": "2026-12-07T18:47:02.000Z",
+      "points": 119
+    },
+    {
+      "objectID": "50749819",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "domain": "finance.yahoo.com",
+      "publishedAt": "2026-12-03T17:59:50.000Z",
+      "points": 117
+    },
+    {
+      "objectID": "50823054",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-09T14:33:33.000Z",
+      "points": 107
     }
   ]
 }
