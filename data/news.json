@@ -1,14 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T20:48:46.573Z",
+  "fetchedAt": "2026-12-10T14:24:30.314Z",
   "stories": [
-    {
-      "objectID": "50736464",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "domain": "lists.zx2c4.com",
-      "publishedAt": "2026-12-02T21:26:00.000Z",
-      "points": 1009
-    },
     {
       "objectID": "50762585",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -26,20 +18,28 @@
       "points": 890
     },
     {
-      "objectID": "50757517",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 743
-    },
-    {
       "objectID": "50822944",
       "title": "Why are we taking AI executives seriously?",
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-09T14:23:33.000Z",
-      "points": 679
+      "points": 816
+    },
+    {
+      "objectID": "50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "domain": "noemamag.com",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "points": 747
+    },
+    {
+      "objectID": "50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "domain": "oaklandside.org",
+      "publishedAt": "2026-12-09T21:16:45.000Z",
+      "points": 671
     },
     {
       "objectID": "50760520",
@@ -55,31 +55,7 @@
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
       "publishedAt": "2026-12-08T17:00:16.000Z",
-      "points": 597
-    },
-    {
-      "objectID": "50742477",
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
-      "domain": "ai-killchain.airwars.org",
-      "publishedAt": "2026-12-03T08:18:38.000Z",
-      "points": 550
-    },
-    {
-      "objectID": "50796504",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 498
-    },
-    {
-      "objectID": "50787397",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-06T20:29:13.000Z",
-      "points": 479
+      "points": 624
     },
     {
       "objectID": "50812260",
@@ -87,7 +63,31 @@
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
       "publishedAt": "2026-12-08T18:25:27.000Z",
-      "points": 470
+      "points": 512
+    },
+    {
+      "objectID": "50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
+      "points": 501
+    },
+    {
+      "objectID": "50787397",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "points": 480
+    },
+    {
+      "objectID": "50833479",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "domain": "sarajacobs.house.gov",
+      "publishedAt": "2026-12-10T04:24:35.000Z",
+      "points": 387
     },
     {
       "objectID": "50756365",
@@ -122,6 +122,14 @@
       "points": 264
     },
     {
+      "objectID": "50828791",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "domain": "openai.com",
+      "publishedAt": "2026-12-09T21:02:22.000Z",
+      "points": 248
+    },
+    {
       "objectID": "50777949",
       "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
@@ -146,20 +154,12 @@
       "points": 119
     },
     {
-      "objectID": "50749819",
-      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
-      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "domain": "finance.yahoo.com",
-      "publishedAt": "2026-12-03T17:59:50.000Z",
-      "points": 117
-    },
-    {
       "objectID": "50823054",
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
       "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-09T14:33:33.000Z",
-      "points": 107
+      "points": 117
     }
   ]
 }
