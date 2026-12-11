@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T14:24:30.314Z",
+  "fetchedAt": "2026-12-11T09:12:10.253Z",
   "stories": [
     {
       "objectID": "50762585",
@@ -7,15 +7,7 @@
       "url": "https://an.dywa.ng/ecc.html",
       "domain": "an.dywa.ng",
       "publishedAt": "2026-12-04T16:00:11.000Z",
-      "points": 1007
-    },
-    {
-      "objectID": "50754860",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "domain": "drawsolve.com",
-      "publishedAt": "2026-12-04T00:55:48.000Z",
-      "points": 890
+      "points": 1009
     },
     {
       "objectID": "50822944",
@@ -23,15 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-09T14:23:33.000Z",
-      "points": 816
-    },
-    {
-      "objectID": "50757517",
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "domain": "noemamag.com",
-      "publishedAt": "2026-12-04T07:24:44.000Z",
-      "points": 747
+      "points": 843
     },
     {
       "objectID": "50828982",
@@ -39,7 +23,15 @@
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "domain": "oaklandside.org",
       "publishedAt": "2026-12-09T21:16:45.000Z",
-      "points": 671
+      "points": 733
+    },
+    {
+      "objectID": "50810899",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "domain": "openrouter.ai",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "points": 630
     },
     {
       "objectID": "50760520",
@@ -50,12 +42,12 @@
       "points": 627
     },
     {
-      "objectID": "50810899",
-      "title": "State of AI, 2026",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "domain": "openrouter.ai",
-      "publishedAt": "2026-12-08T17:00:16.000Z",
-      "points": 624
+      "objectID": "50847856",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-11T02:39:54.000Z",
+      "points": 555
     },
     {
       "objectID": "50812260",
@@ -63,7 +55,7 @@
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
       "publishedAt": "2026-12-08T18:25:27.000Z",
-      "points": 512
+      "points": 522
     },
     {
       "objectID": "50796504",
@@ -71,7 +63,7 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 501
+      "points": 505
     },
     {
       "objectID": "50787397",
@@ -87,15 +79,15 @@
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
       "publishedAt": "2026-12-10T04:24:35.000Z",
-      "points": 387
+      "points": 437
     },
     {
-      "objectID": "50756365",
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "domain": "futurism.com",
-      "publishedAt": "2026-12-04T04:14:12.000Z",
-      "points": 375
+      "objectID": "50848787",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "domain": "trustmebrocertificateauthority.com",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "points": 371
     },
     {
       "objectID": "50769052",
@@ -106,20 +98,12 @@
       "points": 289
     },
     {
-      "objectID": "50752383",
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "domain": "eastsidewatch.com",
-      "publishedAt": "2026-12-03T20:58:47.000Z",
-      "points": 266
-    },
-    {
       "objectID": "50792109",
       "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "domain": "vitalik.eth.limo",
       "publishedAt": "2026-12-07T07:08:03.000Z",
-      "points": 264
+      "points": 266
     },
     {
       "objectID": "50828791",
@@ -127,7 +111,7 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "domain": "openai.com",
       "publishedAt": "2026-12-09T21:02:22.000Z",
-      "points": 248
+      "points": 259
     },
     {
       "objectID": "50777949",
@@ -138,28 +122,44 @@
       "points": 206
     },
     {
+      "objectID": "50842509",
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-10T18:59:11.000Z",
+      "points": 201
+    },
+    {
       "objectID": "50773867",
       "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
       "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
       "domain": "journals.sagepub.com",
       "publishedAt": "2026-12-05T14:23:49.000Z",
-      "points": 154
+      "points": 155
     },
     {
-      "objectID": "50798847",
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "domain": "thecityreporter.nyc",
-      "publishedAt": "2026-12-07T18:47:02.000Z",
-      "points": 119
+      "objectID": "50840177",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-10T16:14:23.000Z",
+      "points": 138
     },
     {
-      "objectID": "50823054",
-      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-09T14:33:33.000Z",
-      "points": 117
+      "objectID": "50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "domain": "github.com",
+      "publishedAt": "2026-12-11T00:31:36.000Z",
+      "points": 132
+    },
+    {
+      "objectID": "50841671",
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "domain": "youtube.com",
+      "publishedAt": "2026-12-10T18:03:56.000Z",
+      "points": 123
     }
   ]
 }
