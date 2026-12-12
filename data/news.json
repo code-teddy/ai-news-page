@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T05:50:15.211Z",
+  "fetchedAt": "2026-12-12T22:03:27.427Z",
   "stories": [
     {
       "objectID": "50848787",
@@ -7,7 +7,7 @@
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
       "publishedAt": "2026-12-11T05:00:21.000Z",
-      "points": 1113
+      "points": 1140
     },
     {
       "objectID": "50850418",
@@ -15,7 +15,7 @@
       "url": "https://openface.co/",
       "domain": "openface.co",
       "publishedAt": "2026-12-11T08:57:01.000Z",
-      "points": 941
+      "points": 979
     },
     {
       "objectID": "50847856",
@@ -23,7 +23,7 @@
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "domain": "twitter.com",
       "publishedAt": "2026-12-11T02:39:54.000Z",
-      "points": 939
+      "points": 968
     },
     {
       "objectID": "50822944",
@@ -31,7 +31,7 @@
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-09T14:23:33.000Z",
-      "points": 847
+      "points": 848
     },
     {
       "objectID": "50828982",
@@ -39,7 +39,15 @@
       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "domain": "oaklandside.org",
       "publishedAt": "2026-12-09T21:16:45.000Z",
-      "points": 742
+      "points": 743
+    },
+    {
+      "objectID": "50863065",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "domain": "danshapiro.com",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "points": 664
     },
     {
       "objectID": "50810899",
@@ -47,7 +55,7 @@
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
       "publishedAt": "2026-12-08T17:00:16.000Z",
-      "points": 632
+      "points": 635
     },
     {
       "objectID": "50812260",
@@ -55,7 +63,7 @@
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
       "domain": "twitter.com",
       "publishedAt": "2026-12-08T18:25:27.000Z",
-      "points": 524
+      "points": 527
     },
     {
       "objectID": "50796504",
@@ -63,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 507
+      "points": 508
     },
     {
       "objectID": "50787397",
@@ -79,7 +87,15 @@
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
       "publishedAt": "2026-12-10T04:24:35.000Z",
-      "points": 445
+      "points": 448
+    },
+    {
+      "objectID": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-11T15:57:15.000Z",
+      "points": 344
     },
     {
       "objectID": "50792109",
@@ -103,7 +119,7 @@
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "domain": "mopan.ai",
       "publishedAt": "2026-12-11T06:19:26.000Z",
-      "points": 241
+      "points": 243
     },
     {
       "objectID": "50842509",
@@ -111,15 +127,7 @@
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
       "domain": "twitter.com",
       "publishedAt": "2026-12-10T18:59:11.000Z",
-      "points": 214
-    },
-    {
-      "objectID": "50777949",
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "domain": "latinamericanpost.com",
-      "publishedAt": "2026-12-05T21:20:56.000Z",
-      "points": 206
+      "points": 216
     },
     {
       "objectID": "50846892",
@@ -127,23 +135,7 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "domain": "github.com",
       "publishedAt": "2026-12-11T00:31:36.000Z",
-      "points": 201
-    },
-    {
-      "objectID": "50854831",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-11T15:57:15.000Z",
-      "points": 171
-    },
-    {
-      "objectID": "50773867",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "domain": "journals.sagepub.com",
-      "publishedAt": "2026-12-05T14:23:49.000Z",
-      "points": 155
+      "points": 211
     },
     {
       "objectID": "50840177",
@@ -151,7 +143,7 @@
       "url": "https://news.ycombinator.com/item?id=50840177",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-10T16:14:23.000Z",
-      "points": 152
+      "points": 154
     },
     {
       "objectID": "50841671",
@@ -159,7 +151,15 @@
       "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
       "domain": "youtube.com",
       "publishedAt": "2026-12-10T18:03:56.000Z",
-      "points": 127
+      "points": 128
+    },
+    {
+      "objectID": "50850547",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "domain": "anthropic.com",
+      "publishedAt": "2026-12-11T09:13:04.000Z",
+      "points": 125
     }
   ]
 }
