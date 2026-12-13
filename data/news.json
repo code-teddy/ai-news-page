@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T22:03:27.427Z",
+  "fetchedAt": "2026-12-13T13:21:07.753Z",
   "stories": [
     {
       "objectID": "50848787",
@@ -7,7 +7,7 @@
       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
       "domain": "trustmebrocertificateauthority.com",
       "publishedAt": "2026-12-11T05:00:21.000Z",
-      "points": 1140
+      "points": 1152
     },
     {
       "objectID": "50850418",
@@ -15,7 +15,7 @@
       "url": "https://openface.co/",
       "domain": "openface.co",
       "publishedAt": "2026-12-11T08:57:01.000Z",
-      "points": 979
+      "points": 994
     },
     {
       "objectID": "50847856",
@@ -23,7 +23,7 @@
       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "domain": "twitter.com",
       "publishedAt": "2026-12-11T02:39:54.000Z",
-      "points": 968
+      "points": 976
     },
     {
       "objectID": "50822944",
@@ -31,7 +31,7 @@
       "url": "https://news.ycombinator.com/item?id=50822944",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-09T14:23:33.000Z",
-      "points": 848
+      "points": 850
     },
     {
       "objectID": "50828982",
@@ -47,7 +47,7 @@
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "domain": "danshapiro.com",
       "publishedAt": "2026-12-12T06:09:21.000Z",
-      "points": 664
+      "points": 734
     },
     {
       "objectID": "50810899",
@@ -55,7 +55,7 @@
       "url": "https://openrouter.ai/state-of-ai/2026",
       "domain": "openrouter.ai",
       "publishedAt": "2026-12-08T17:00:16.000Z",
-      "points": 635
+      "points": 636
     },
     {
       "objectID": "50812260",
@@ -71,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=50796504",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-07T15:39:06.000Z",
-      "points": 508
+      "points": 509
     },
     {
       "objectID": "50787397",
@@ -95,7 +95,7 @@
       "url": "https://news.ycombinator.com/item?id=50854831",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-11T15:57:15.000Z",
-      "points": 344
+      "points": 360
     },
     {
       "objectID": "50792109",
@@ -111,7 +111,7 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "domain": "openai.com",
       "publishedAt": "2026-12-09T21:02:22.000Z",
-      "points": 264
+      "points": 265
     },
     {
       "objectID": "50849320",
@@ -119,7 +119,7 @@
       "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
       "domain": "mopan.ai",
       "publishedAt": "2026-12-11T06:19:26.000Z",
-      "points": 243
+      "points": 246
     },
     {
       "objectID": "50842509",
@@ -127,7 +127,7 @@
       "url": "https://twitter.com/superalesha/status/2130956967006908910",
       "domain": "twitter.com",
       "publishedAt": "2026-12-10T18:59:11.000Z",
-      "points": 216
+      "points": 218
     },
     {
       "objectID": "50846892",
@@ -143,7 +143,7 @@
       "url": "https://news.ycombinator.com/item?id=50840177",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-10T16:14:23.000Z",
-      "points": 154
+      "points": 155
     },
     {
       "objectID": "50841671",
@@ -159,7 +159,7 @@
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-11T09:13:04.000Z",
-      "points": 125
+      "points": 126
     }
   ]
 }
