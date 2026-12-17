@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:56:31.654Z",
+  "fetchedAt": "2026-12-17T22:00:04.830Z",
   "stories": [
     {
       "objectID": "50848787",
@@ -15,7 +15,7 @@
       "url": "https://openface.co/",
       "domain": "openface.co",
       "publishedAt": "2026-12-11T08:57:01.000Z",
-      "points": 1011
+      "points": 1012
     },
     {
       "objectID": "50847856",
@@ -47,7 +47,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 680
+      "points": 682
     },
     {
       "objectID": "50921426",
@@ -55,7 +55,15 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 601
+      "points": 617
+    },
+    {
+      "objectID": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "domain": "fast.ai",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "points": 607
     },
     {
       "objectID": "50883914",
@@ -67,19 +75,11 @@
     },
     {
       "objectID": "50917761",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "domain": "radaibench.org",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 571
-    },
-    {
-      "objectID": "50921804",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "domain": "fast.ai",
-      "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 536
+      "points": 576
     },
     {
       "objectID": "50921788",
@@ -87,7 +87,7 @@
       "url": "https://www.allstate.com/serviceupdate",
       "domain": "allstate.com",
       "publishedAt": "2026-12-16T16:22:03.000Z",
-      "points": 514
+      "points": 548
     },
     {
       "objectID": "50914441",
@@ -95,7 +95,15 @@
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "domain": "krebsonsecurity.com",
       "publishedAt": "2026-12-16T03:26:39.000Z",
-      "points": 507
+      "points": 517
+    },
+    {
+      "objectID": "50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "domain": "wisdomtable.ai",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "points": 471
     },
     {
       "objectID": "50879862",
@@ -111,7 +119,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 397
+      "points": 402
     },
     {
       "objectID": "50854831",
@@ -119,15 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50854831",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-11T15:57:15.000Z",
-      "points": 376
-    },
-    {
-      "objectID": "50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "domain": "wisdomtable.ai",
-      "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 347
+      "points": 377
     },
     {
       "objectID": "50894420",
@@ -146,11 +146,11 @@
       "points": 250
     },
     {
-      "objectID": "50842509",
-      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "domain": "twitter.com",
-      "publishedAt": "2026-12-10T18:59:11.000Z",
+      "objectID": "50921838",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "domain": "techspot.com",
+      "publishedAt": "2026-12-16T16:24:50.000Z",
       "points": 218
     },
     {
