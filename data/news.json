@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T17:08:50.511Z",
+  "fetchedAt": "2026-12-17T00:00:06.474Z",
   "stories": [
     {
       "objectID": "50848787",
@@ -34,14 +34,6 @@
       "points": 789
     },
     {
-      "objectID": "50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-      "domain": "oaklandside.org",
-      "publishedAt": "2026-12-09T21:16:45.000Z",
-      "points": 744
-    },
-    {
       "objectID": "50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
@@ -55,7 +47,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 673
+      "points": 676
     },
     {
       "objectID": "50883914",
@@ -71,7 +63,23 @@
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "domain": "radaibench.org",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 542
+      "points": 559
+    },
+    {
+      "objectID": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "points": 544
+    },
+    {
+      "objectID": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "domain": "krebsonsecurity.com",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "points": 500
     },
     {
       "objectID": "50879862",
@@ -87,23 +95,15 @@
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
       "domain": "sarajacobs.house.gov",
       "publishedAt": "2026-12-10T04:24:35.000Z",
-      "points": 448
+      "points": 449
     },
     {
-      "objectID": "50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "domain": "krebsonsecurity.com",
-      "publishedAt": "2026-12-16T03:26:39.000Z",
-      "points": 406
-    },
-    {
-      "objectID": "50854831",
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-11T15:57:15.000Z",
-      "points": 375
+      "objectID": "50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "domain": "allstate.com",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "points": 395
     },
     {
       "objectID": "50911359",
@@ -111,7 +111,23 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 355
+      "points": 383
+    },
+    {
+      "objectID": "50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-11T15:57:15.000Z",
+      "points": 376
+    },
+    {
+      "objectID": "50921804",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "domain": "fast.ai",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "points": 339
     },
     {
       "objectID": "50894420",
@@ -119,15 +135,7 @@
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "domain": "twitter.com",
       "publishedAt": "2026-12-14T18:25:33.000Z",
-      "points": 331
-    },
-    {
-      "objectID": "50828791",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "domain": "openai.com",
-      "publishedAt": "2026-12-09T21:02:22.000Z",
-      "points": 268
+      "points": 335
     },
     {
       "objectID": "50849320",
@@ -152,14 +160,6 @@
       "domain": "github.com",
       "publishedAt": "2026-12-11T00:31:36.000Z",
       "points": 217
-    },
-    {
-      "objectID": "50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 160
     }
   ]
 }
