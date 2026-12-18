@@ -1,14 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T05:14:24.472Z",
+  "fetchedAt": "2026-12-18T12:37:32.662Z",
   "stories": [
-    {
-      "objectID": "50850418",
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "domain": "openface.co",
-      "publishedAt": "2026-12-11T08:57:01.000Z",
-      "points": 1012
-    },
     {
       "objectID": "50863065",
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -31,15 +23,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 682
-    },
-    {
-      "objectID": "50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 620
+      "points": 683
     },
     {
       "objectID": "50921804",
@@ -47,7 +31,15 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "domain": "fast.ai",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 618
+      "points": 621
+    },
+    {
+      "objectID": "50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "points": 621
     },
     {
       "objectID": "50883914",
@@ -55,7 +47,7 @@
       "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "domain": "kidscreen.com",
       "publishedAt": "2026-12-14T01:37:28.000Z",
-      "points": 587
+      "points": 588
     },
     {
       "objectID": "50917761",
@@ -63,7 +55,7 @@
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "domain": "radaibench.org",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 576
+      "points": 577
     },
     {
       "objectID": "50921788",
@@ -87,7 +79,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 484
+      "points": 493
     },
     {
       "objectID": "50879862",
@@ -103,7 +95,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 403
+      "points": 405
     },
     {
       "objectID": "50854831",
@@ -122,20 +114,12 @@
       "points": 337
     },
     {
-      "objectID": "50849320",
-      "title": "How to make real pixel art games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "domain": "mopan.ai",
-      "publishedAt": "2026-12-11T06:19:26.000Z",
-      "points": 250
-    },
-    {
       "objectID": "50921838",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "domain": "techspot.com",
       "publishedAt": "2026-12-16T16:24:50.000Z",
-      "points": 219
+      "points": 220
     },
     {
       "objectID": "50922488",
@@ -146,20 +130,36 @@
       "points": 168
     },
     {
+      "objectID": "50935626",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "domain": "economist.com",
+      "publishedAt": "2026-12-17T13:40:46.000Z",
+      "points": 147
+    },
+    {
+      "objectID": "50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "domain": "hamel.dev",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "points": 144
+    },
+    {
+      "objectID": "50943084",
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "domain": "coryalthoff.com",
+      "publishedAt": "2026-12-17T21:33:07.000Z",
+      "points": 137
+    },
+    {
       "objectID": "50868134",
       "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
       "url": "https://github.com/tuct/alpstuga-esphome",
       "domain": "github.com",
       "publishedAt": "2026-12-12T18:35:46.000Z",
       "points": 137
-    },
-    {
-      "objectID": "50899739",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "domain": "nu-mcp.nubank.com.br",
-      "publishedAt": "2026-12-15T01:24:02.000Z",
-      "points": 133
     }
   ]
 }
