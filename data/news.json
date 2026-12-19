@@ -1,6 +1,14 @@
 {
-  "fetchedAt": "2026-12-19T16:58:53.141Z",
+  "fetchedAt": "2026-12-19T21:13:17.735Z",
   "stories": [
+    {
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "points": 711
+    },
     {
       "objectID": "50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
@@ -15,15 +23,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 688
-    },
-    {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 636
+      "points": 689
     },
     {
       "objectID": "50921804",
@@ -71,7 +71,7 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 536
+      "points": 542
     },
     {
       "objectID": "50914441",
@@ -87,7 +87,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 505
+      "points": 506
     },
     {
       "objectID": "50879862",
@@ -103,7 +103,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 410
+      "points": 411
     },
     {
       "objectID": "50894420",
@@ -127,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 186
+      "points": 188
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,7 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 175
+      "points": 180
     },
     {
       "objectID": "50922488",
