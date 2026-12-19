@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:57:37.003Z",
+  "fetchedAt": "2026-12-19T16:58:53.141Z",
   "stories": [
     {
       "objectID": "50869724",
@@ -18,6 +18,14 @@
       "points": 688
     },
     {
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "points": 636
+    },
+    {
       "objectID": "50921804",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
@@ -31,7 +39,7 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 625
+      "points": 626
     },
     {
       "objectID": "50883914",
@@ -58,20 +66,12 @@
       "points": 556
     },
     {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 552
-    },
-    {
       "objectID": "50948647",
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 529
+      "points": 536
     },
     {
       "objectID": "50914441",
@@ -87,7 +87,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 504
+      "points": 505
     },
     {
       "objectID": "50879862",
@@ -127,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 179
+      "points": 186
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,7 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 172
+      "points": 175
     },
     {
       "objectID": "50922488",
@@ -151,7 +151,7 @@
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "domain": "twitter.com",
       "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 150
+      "points": 155
     },
     {
       "objectID": "50943084",
