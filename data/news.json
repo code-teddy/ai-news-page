@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:55:15.524Z",
+  "fetchedAt": "2026-12-19T05:03:47.099Z",
   "stories": [
     {
       "objectID": "50863065",
@@ -39,7 +39,7 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 624
+      "points": 625
     },
     {
       "objectID": "50883914",
@@ -74,12 +74,20 @@
       "points": 523
     },
     {
+      "objectID": "50948647",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "domain": "hamel.dev",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "points": 512
+    },
+    {
       "objectID": "50927560",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 502
+      "points": 504
     },
     {
       "objectID": "50879862",
@@ -88,14 +96,6 @@
       "domain": "sid.ai",
       "publishedAt": "2026-12-13T19:06:06.000Z",
       "points": 452
-    },
-    {
-      "objectID": "50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "domain": "hamel.dev",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 431
     },
     {
       "objectID": "50911359",
@@ -111,7 +111,7 @@
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "domain": "twitter.com",
       "publishedAt": "2026-12-14T18:25:33.000Z",
-      "points": 338
+      "points": 339
     },
     {
       "objectID": "50921838",
@@ -122,12 +122,12 @@
       "points": 222
     },
     {
-      "objectID": "50922488",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-16T17:10:35.000Z",
-      "points": 169
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "points": 204
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,23 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 166
+      "points": 172
+    },
+    {
+      "objectID": "50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-16T17:10:35.000Z",
+      "points": 170
+    },
+    {
+      "objectID": "50954030",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-18T16:59:32.000Z",
+      "points": 157
     },
     {
       "objectID": "50943084",
@@ -143,23 +159,7 @@
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "domain": "coryalthoff.com",
       "publishedAt": "2026-12-17T21:33:07.000Z",
-      "points": 140
-    },
-    {
-      "objectID": "50868134",
-      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "url": "https://github.com/tuct/alpstuga-esphome",
-      "domain": "github.com",
-      "publishedAt": "2026-12-12T18:35:46.000Z",
-      "points": 137
-    },
-    {
-      "objectID": "50899739",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "domain": "nu-mcp.nubank.com.br",
-      "publishedAt": "2026-12-15T01:24:02.000Z",
-      "points": 133
+      "points": 141
     }
   ]
 }
