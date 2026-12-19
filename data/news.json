@@ -1,21 +1,13 @@
 {
-  "fetchedAt": "2026-12-19T05:03:47.099Z",
+  "fetchedAt": "2026-12-19T11:57:37.003Z",
   "stories": [
-    {
-      "objectID": "50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "domain": "danshapiro.com",
-      "publishedAt": "2026-12-12T06:09:21.000Z",
-      "points": 790
-    },
     {
       "objectID": "50869724",
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
       "domain": "mlq.ai",
       "publishedAt": "2026-12-12T21:18:38.000Z",
-      "points": 705
+      "points": 706
     },
     {
       "objectID": "50890747",
@@ -23,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 687
+      "points": 688
     },
     {
       "objectID": "50921804",
@@ -63,15 +55,15 @@
       "url": "https://www.allstate.com/serviceupdate",
       "domain": "allstate.com",
       "publishedAt": "2026-12-16T16:22:03.000Z",
-      "points": 555
+      "points": 556
     },
     {
-      "objectID": "50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "domain": "krebsonsecurity.com",
-      "publishedAt": "2026-12-16T03:26:39.000Z",
-      "points": 523
+      "objectID": "50960304",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "domain": "anthropic.com",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "points": 552
     },
     {
       "objectID": "50948647",
@@ -79,7 +71,15 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 512
+      "points": 529
+    },
+    {
+      "objectID": "50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "domain": "krebsonsecurity.com",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "points": 524
     },
     {
       "objectID": "50927560",
@@ -122,12 +122,12 @@
       "points": 222
     },
     {
-      "objectID": "50960304",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "domain": "anthropic.com",
-      "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 204
+      "objectID": "50954030",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-18T16:59:32.000Z",
+      "points": 179
     },
     {
       "objectID": "50935626",
@@ -146,12 +146,12 @@
       "points": 170
     },
     {
-      "objectID": "50954030",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 157
+      "objectID": "50956920",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "points": 150
     },
     {
       "objectID": "50943084",
@@ -159,7 +159,7 @@
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "domain": "coryalthoff.com",
       "publishedAt": "2026-12-17T21:33:07.000Z",
-      "points": 141
+      "points": 142
     }
   ]
 }
