@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T04:54:00.131Z",
+  "fetchedAt": "2026-12-20T12:05:58.679Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,7 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 769
+      "points": 784
     },
     {
       "objectID": "50890747",
@@ -23,7 +23,7 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "domain": "fast.ai",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 630
+      "points": 631
     },
     {
       "objectID": "50921426",
@@ -63,7 +63,7 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 545
+      "points": 546
     },
     {
       "objectID": "50914441",
@@ -79,7 +79,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 508
+      "points": 509
     },
     {
       "objectID": "50879862",
@@ -95,7 +95,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 411
+      "points": 412
     },
     {
       "objectID": "50894420",
@@ -103,7 +103,7 @@
       "url": "https://twitter.com/paulg/status/2132515722815316160",
       "domain": "twitter.com",
       "publishedAt": "2026-12-14T18:25:33.000Z",
-      "points": 339
+      "points": 340
     },
     {
       "objectID": "50970379",
@@ -111,7 +111,7 @@
       "url": "https://dumpclaude.com/",
       "domain": "dumpclaude.com",
       "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 244
+      "points": 264
     },
     {
       "objectID": "50921838",
@@ -127,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 194
+      "points": 197
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,7 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 181
+      "points": 182
     },
     {
       "objectID": "50922488",
@@ -151,7 +151,7 @@
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "domain": "twitter.com",
       "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 159
+      "points": 160
     },
     {
       "objectID": "50943084",
