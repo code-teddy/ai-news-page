@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T21:13:17.735Z",
+  "fetchedAt": "2026-12-20T04:54:00.131Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,15 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 711
-    },
-    {
-      "objectID": "50869724",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "domain": "mlq.ai",
-      "publishedAt": "2026-12-12T21:18:38.000Z",
-      "points": 706
+      "points": 769
     },
     {
       "objectID": "50890747",
@@ -31,7 +23,7 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "domain": "fast.ai",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 629
+      "points": 630
     },
     {
       "objectID": "50921426",
@@ -71,7 +63,7 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 542
+      "points": 545
     },
     {
       "objectID": "50914441",
@@ -79,7 +71,7 @@
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "domain": "krebsonsecurity.com",
       "publishedAt": "2026-12-16T03:26:39.000Z",
-      "points": 524
+      "points": 525
     },
     {
       "objectID": "50927560",
@@ -87,7 +79,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 506
+      "points": 508
     },
     {
       "objectID": "50879862",
@@ -114,6 +106,14 @@
       "points": 339
     },
     {
+      "objectID": "50970379",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "domain": "dumpclaude.com",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "points": 244
+    },
+    {
       "objectID": "50921838",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
@@ -127,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 188
+      "points": 194
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,7 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 180
+      "points": 181
     },
     {
       "objectID": "50922488",
@@ -151,7 +151,7 @@
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "domain": "twitter.com",
       "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 155
+      "points": 159
     },
     {
       "objectID": "50943084",
