@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T12:05:58.679Z",
+  "fetchedAt": "2026-12-20T17:17:13.481Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,7 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 784
+      "points": 797
     },
     {
       "objectID": "50890747",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 689
+      "points": 690
     },
     {
       "objectID": "50921804",
@@ -31,7 +31,7 @@
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 626
+      "points": 627
     },
     {
       "objectID": "50883914",
@@ -47,7 +47,7 @@
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "domain": "radaibench.org",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 577
+      "points": 578
     },
     {
       "objectID": "50921788",
@@ -63,7 +63,7 @@
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 546
+      "points": 550
     },
     {
       "objectID": "50914441",
@@ -87,7 +87,7 @@
       "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "domain": "sid.ai",
       "publishedAt": "2026-12-13T19:06:06.000Z",
-      "points": 452
+      "points": 453
     },
     {
       "objectID": "50911359",
@@ -95,7 +95,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 412
+      "points": 415
     },
     {
       "objectID": "50894420",
@@ -111,7 +111,7 @@
       "url": "https://dumpclaude.com/",
       "domain": "dumpclaude.com",
       "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 264
+      "points": 271
     },
     {
       "objectID": "50921838",
@@ -119,7 +119,7 @@
       "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "domain": "techspot.com",
       "publishedAt": "2026-12-16T16:24:50.000Z",
-      "points": 222
+      "points": 223
     },
     {
       "objectID": "50954030",
@@ -127,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 197
+      "points": 199
     },
     {
       "objectID": "50935626",
@@ -135,7 +135,7 @@
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 182
+      "points": 184
     },
     {
       "objectID": "50922488",
@@ -151,7 +151,7 @@
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "domain": "twitter.com",
       "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 160
+      "points": 161
     },
     {
       "objectID": "50943084",
