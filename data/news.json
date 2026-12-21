@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:30:52.752Z",
+  "fetchedAt": "2026-12-21T15:04:51.907Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,15 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 812
-    },
-    {
-      "objectID": "50890747",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 691
+      "points": 820
     },
     {
       "objectID": "50921804",
@@ -34,12 +26,20 @@
       "points": 627
     },
     {
+      "objectID": "50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "domain": "danclark.org",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "points": 584
+    },
+    {
       "objectID": "50917761",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "domain": "radaibench.org",
       "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 578
+      "points": 579
     },
     {
       "objectID": "50921788",
@@ -48,6 +48,14 @@
       "domain": "allstate.com",
       "publishedAt": "2026-12-16T16:22:03.000Z",
       "points": 557
+    },
+    {
+      "objectID": "50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "domain": "cnbc.com",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "points": 556
     },
     {
       "objectID": "50948647",
@@ -79,15 +87,7 @@
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "domain": "thepricer.org",
       "publishedAt": "2026-12-15T21:57:34.000Z",
-      "points": 415
-    },
-    {
-      "objectID": "50983657",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "domain": "danclark.org",
-      "publishedAt": "2026-12-21T00:41:17.000Z",
-      "points": 391
+      "points": 416
     },
     {
       "objectID": "50894420",
@@ -98,12 +98,12 @@
       "points": 340
     },
     {
-      "objectID": "50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "domain": "cnbc.com",
-      "publishedAt": "2026-12-21T01:30:52.000Z",
-      "points": 282
+      "objectID": "50984235",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "domain": "ey.com",
+      "publishedAt": "2026-12-21T01:58:31.000Z",
+      "points": 304
     },
     {
       "objectID": "50970379",
@@ -111,7 +111,7 @@
       "url": "https://dumpclaude.com/",
       "domain": "dumpclaude.com",
       "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 279
+      "points": 285
     },
     {
       "objectID": "50921838",
@@ -138,12 +138,12 @@
       "points": 185
     },
     {
-      "objectID": "50922488",
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-16T17:10:35.000Z",
-      "points": 171
+      "objectID": "50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "points": 185
     },
     {
       "objectID": "50977135",
@@ -151,15 +151,15 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-20T14:12:38.000Z",
-      "points": 167
+      "points": 179
     },
     {
-      "objectID": "50956920",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "domain": "twitter.com",
-      "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 162
+      "objectID": "50922488",
+      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-16T17:10:35.000Z",
+      "points": 171
     }
   ]
 }
