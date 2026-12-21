@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T21:32:01.413Z",
+  "fetchedAt": "2026-12-21T05:30:52.752Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,7 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 806
+      "points": 812
     },
     {
       "objectID": "50890747",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-14T14:50:12.000Z",
-      "points": 690
+      "points": 691
     },
     {
       "objectID": "50921804",
@@ -34,14 +34,6 @@
       "points": 627
     },
     {
-      "objectID": "50883914",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "domain": "kidscreen.com",
-      "publishedAt": "2026-12-14T01:37:28.000Z",
-      "points": 588
-    },
-    {
       "objectID": "50917761",
       "title": "Are radiologists out of a job? I tested 8 AI models to find out",
       "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
@@ -55,7 +47,7 @@
       "url": "https://www.allstate.com/serviceupdate",
       "domain": "allstate.com",
       "publishedAt": "2026-12-16T16:22:03.000Z",
-      "points": 556
+      "points": 557
     },
     {
       "objectID": "50948647",
@@ -90,6 +82,14 @@
       "points": 415
     },
     {
+      "objectID": "50983657",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "domain": "danclark.org",
+      "publishedAt": "2026-12-21T00:41:17.000Z",
+      "points": 391
+    },
+    {
       "objectID": "50894420",
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -98,12 +98,20 @@
       "points": 340
     },
     {
+      "objectID": "50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "domain": "cnbc.com",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "points": 282
+    },
+    {
       "objectID": "50970379",
       "title": "Cancel Claude and Keep AI Research Open",
       "url": "https://dumpclaude.com/",
       "domain": "dumpclaude.com",
       "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 275
+      "points": 279
     },
     {
       "objectID": "50921838",
@@ -138,28 +146,20 @@
       "points": 171
     },
     {
+      "objectID": "50977135",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-20T14:12:38.000Z",
+      "points": 167
+    },
+    {
       "objectID": "50956920",
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "domain": "twitter.com",
       "publishedAt": "2026-12-18T20:30:37.000Z",
       "points": 162
-    },
-    {
-      "objectID": "50943084",
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "domain": "coryalthoff.com",
-      "publishedAt": "2026-12-17T21:33:07.000Z",
-      "points": 142
-    },
-    {
-      "objectID": "50899739",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "domain": "nu-mcp.nubank.com.br",
-      "publishedAt": "2026-12-15T01:24:02.000Z",
-      "points": 133
     }
   ]
 }
