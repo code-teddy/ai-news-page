@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T15:04:51.907Z",
+  "fetchedAt": "2026-12-22T00:29:16.604Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -7,7 +7,7 @@
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
-      "points": 820
+      "points": 826
     },
     {
       "objectID": "50921804",
@@ -15,7 +15,7 @@
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "domain": "fast.ai",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 631
+      "points": 632
     },
     {
       "objectID": "50921426",
@@ -31,7 +31,7 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "domain": "danclark.org",
       "publishedAt": "2026-12-21T00:41:17.000Z",
-      "points": 584
+      "points": 597
     },
     {
       "objectID": "50917761",
@@ -42,6 +42,14 @@
       "points": 579
     },
     {
+      "objectID": "50984048",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "domain": "cnbc.com",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "points": 563
+    },
+    {
       "objectID": "50921788",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
@@ -50,20 +58,12 @@
       "points": 557
     },
     {
-      "objectID": "50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "domain": "cnbc.com",
-      "publishedAt": "2026-12-21T01:30:52.000Z",
-      "points": 556
-    },
-    {
       "objectID": "50948647",
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "domain": "hamel.dev",
       "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 550
+      "points": 551
     },
     {
       "objectID": "50914441",
@@ -90,20 +90,12 @@
       "points": 416
     },
     {
-      "objectID": "50894420",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "domain": "twitter.com",
-      "publishedAt": "2026-12-14T18:25:33.000Z",
-      "points": 340
-    },
-    {
       "objectID": "50984235",
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "domain": "ey.com",
       "publishedAt": "2026-12-21T01:58:31.000Z",
-      "points": 304
+      "points": 313
     },
     {
       "objectID": "50970379",
@@ -111,7 +103,7 @@
       "url": "https://dumpclaude.com/",
       "domain": "dumpclaude.com",
       "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 285
+      "points": 289
     },
     {
       "objectID": "50921838",
@@ -130,6 +122,14 @@
       "points": 200
     },
     {
+      "objectID": "50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "points": 190
+    },
+    {
       "objectID": "50935626",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -138,20 +138,12 @@
       "points": 185
     },
     {
-      "objectID": "50984133",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-21T01:45:19.000Z",
-      "points": 185
-    },
-    {
       "objectID": "50977135",
       "title": "Ask HN: Future of AI?",
       "url": "https://news.ycombinator.com/item?id=50977135",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-20T14:12:38.000Z",
-      "points": 179
+      "points": 182
     },
     {
       "objectID": "50922488",
@@ -160,6 +152,14 @@
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-16T17:10:35.000Z",
       "points": 171
+    },
+    {
+      "objectID": "50956920",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "points": 162
     }
   ]
 }
