@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T00:29:16.604Z",
+  "fetchedAt": "2026-12-22T13:55:07.643Z",
   "stories": [
     {
       "objectID": "50960304",
@@ -10,12 +10,20 @@
       "points": 826
     },
     {
+      "objectID": "51004044",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-22T09:36:14.000Z",
+      "points": 645
+    },
+    {
       "objectID": "50921804",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
       "domain": "fast.ai",
       "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 632
+      "points": 634
     },
     {
       "objectID": "50921426",
@@ -31,7 +39,7 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "domain": "danclark.org",
       "publishedAt": "2026-12-21T00:41:17.000Z",
-      "points": 597
+      "points": 600
     },
     {
       "objectID": "50917761",
@@ -47,7 +55,7 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "domain": "cnbc.com",
       "publishedAt": "2026-12-21T01:30:52.000Z",
-      "points": 563
+      "points": 566
     },
     {
       "objectID": "50921788",
@@ -79,7 +87,7 @@
       "url": "https://wisdomtable.ai/",
       "domain": "wisdomtable.ai",
       "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 510
+      "points": 511
     },
     {
       "objectID": "50911359",
@@ -95,7 +103,7 @@
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "domain": "ey.com",
       "publishedAt": "2026-12-21T01:58:31.000Z",
-      "points": 313
+      "points": 334
     },
     {
       "objectID": "50970379",
@@ -119,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 200
+      "points": 201
     },
     {
       "objectID": "50984133",
@@ -152,14 +160,6 @@
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-16T17:10:35.000Z",
       "points": 171
-    },
-    {
-      "objectID": "50956920",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "domain": "twitter.com",
-      "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 162
     }
   ]
 }
