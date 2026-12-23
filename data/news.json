@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T13:40:46.971Z",
+  "fetchedAt": "2026-12-23T22:52:37.657Z",
   "stories": [
     {
       "objectID": "51008586",
@@ -7,7 +7,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1525
+      "points": 1562
     },
     {
       "objectID": "51004044",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1285
+      "points": 1308
     },
     {
       "objectID": "50960304",
@@ -31,23 +31,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 636
-    },
-    {
-      "objectID": "50921804",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "domain": "fast.ai",
-      "publishedAt": "2026-12-16T16:23:17.000Z",
-      "points": 635
-    },
-    {
-      "objectID": "50921426",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-16T15:54:59.000Z",
-      "points": 627
+      "points": 805
     },
     {
       "objectID": "50983657",
@@ -55,7 +39,7 @@
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "domain": "danclark.org",
       "publishedAt": "2026-12-21T00:41:17.000Z",
-      "points": 605
+      "points": 606
     },
     {
       "objectID": "50984048",
@@ -63,15 +47,7 @@
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "domain": "cnbc.com",
       "publishedAt": "2026-12-21T01:30:52.000Z",
-      "points": 568
-    },
-    {
-      "objectID": "50921788",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "domain": "allstate.com",
-      "publishedAt": "2026-12-16T16:22:03.000Z",
-      "points": 557
+      "points": 569
     },
     {
       "objectID": "50948647",
@@ -90,12 +66,20 @@
       "points": 511
     },
     {
+      "objectID": "51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "points": 510
+    },
+    {
       "objectID": "51011848",
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 460
+      "points": 488
     },
     {
       "objectID": "50984235",
@@ -114,28 +98,28 @@
       "points": 290
     },
     {
+      "objectID": "51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "domain": "adriankrebs.ch",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "points": 285
+    },
+    {
+      "objectID": "51023153",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "domain": "yle.fi",
+      "publishedAt": "2026-12-23T14:00:19.000Z",
+      "points": 277
+    },
+    {
       "objectID": "51013474",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "domain": "skepticalscience.com",
       "publishedAt": "2026-12-22T21:02:33.000Z",
-      "points": 237
-    },
-    {
-      "objectID": "51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 232
-    },
-    {
-      "objectID": "50921838",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "domain": "techspot.com",
-      "publishedAt": "2026-12-16T16:24:50.000Z",
-      "points": 223
+      "points": 245
     },
     {
       "objectID": "50954030",
@@ -151,7 +135,7 @@
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "domain": "reuters.com",
       "publishedAt": "2026-12-21T01:45:19.000Z",
-      "points": 192
+      "points": 193
     },
     {
       "objectID": "50935626",
@@ -160,6 +144,22 @@
       "domain": "economist.com",
       "publishedAt": "2026-12-17T13:40:46.000Z",
       "points": 185
+    },
+    {
+      "objectID": "50977135",
+      "title": "Ask HN: Future of AI?",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-20T14:12:38.000Z",
+      "points": 185
+    },
+    {
+      "objectID": "51022760",
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "domain": "fortressofdoors.com",
+      "publishedAt": "2026-12-23T13:24:42.000Z",
+      "points": 164
     }
   ]
 }
