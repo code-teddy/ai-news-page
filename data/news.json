@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T05:55:24.026Z",
+  "fetchedAt": "2026-12-23T13:40:46.971Z",
   "stories": [
     {
       "objectID": "51008586",
@@ -7,7 +7,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1415
+      "points": 1525
     },
     {
       "objectID": "51004044",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1268
+      "points": 1285
     },
     {
       "objectID": "50960304",
@@ -24,6 +24,14 @@
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
       "points": 827
+    },
+    {
+      "objectID": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "points": 636
     },
     {
       "objectID": "50921804",
@@ -48,14 +56,6 @@
       "domain": "danclark.org",
       "publishedAt": "2026-12-21T00:41:17.000Z",
       "points": 605
-    },
-    {
-      "objectID": "50917761",
-      "title": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "domain": "radaibench.org",
-      "publishedAt": "2026-12-16T11:02:32.000Z",
-      "points": 580
     },
     {
       "objectID": "50984048",
@@ -95,7 +95,7 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 431
+      "points": 460
     },
     {
       "objectID": "50984235",
@@ -104,14 +104,6 @@
       "domain": "ey.com",
       "publishedAt": "2026-12-21T01:58:31.000Z",
       "points": 343
-    },
-    {
-      "objectID": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 329
     },
     {
       "objectID": "50970379",
@@ -127,7 +119,15 @@
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "domain": "skepticalscience.com",
       "publishedAt": "2026-12-22T21:02:33.000Z",
-      "points": 228
+      "points": 237
+    },
+    {
+      "objectID": "51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "points": 232
     },
     {
       "objectID": "50921838",
