@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T22:52:37.657Z",
+  "fetchedAt": "2026-12-24T05:58:14.391Z",
   "stories": [
     {
       "objectID": "51008586",
@@ -7,7 +7,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1562
+      "points": 1566
     },
     {
       "objectID": "51004044",
@@ -15,7 +15,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1308
+      "points": 1317
     },
     {
       "objectID": "50960304",
@@ -31,7 +31,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 805
+      "points": 819
     },
     {
       "objectID": "50983657",
@@ -58,20 +58,12 @@
       "points": 551
     },
     {
-      "objectID": "50927560",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "domain": "wisdomtable.ai",
-      "publishedAt": "2026-12-16T23:02:25.000Z",
-      "points": 511
-    },
-    {
       "objectID": "51020354",
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 510
+      "points": 520
     },
     {
       "objectID": "51011848",
@@ -79,7 +71,15 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 488
+      "points": 498
+    },
+    {
+      "objectID": "51026332",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "domain": "adriankrebs.ch",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "points": 394
     },
     {
       "objectID": "50984235",
@@ -90,6 +90,14 @@
       "points": 343
     },
     {
+      "objectID": "51023153",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "domain": "yle.fi",
+      "publishedAt": "2026-12-23T14:00:19.000Z",
+      "points": 321
+    },
+    {
       "objectID": "50970379",
       "title": "Cancel Claude and Keep AI Research Open",
       "url": "https://dumpclaude.com/",
@@ -98,28 +106,12 @@
       "points": 290
     },
     {
-      "objectID": "51026332",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "domain": "adriankrebs.ch",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 285
-    },
-    {
-      "objectID": "51023153",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "domain": "yle.fi",
-      "publishedAt": "2026-12-23T14:00:19.000Z",
-      "points": 277
-    },
-    {
       "objectID": "51013474",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "domain": "skepticalscience.com",
       "publishedAt": "2026-12-22T21:02:33.000Z",
-      "points": 245
+      "points": 246
     },
     {
       "objectID": "50954030",
@@ -138,6 +130,14 @@
       "points": 193
     },
     {
+      "objectID": "51022760",
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "domain": "fortressofdoors.com",
+      "publishedAt": "2026-12-23T13:24:42.000Z",
+      "points": 192
+    },
+    {
       "objectID": "50935626",
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
@@ -154,12 +154,12 @@
       "points": 185
     },
     {
-      "objectID": "51022760",
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "domain": "fortressofdoors.com",
-      "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 164
+      "objectID": "50956920",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "domain": "twitter.com",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "points": 162
     }
   ]
 }
