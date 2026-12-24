@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T05:58:14.391Z",
+  "fetchedAt": "2026-12-24T13:46:05.532Z",
   "stories": [
     {
       "objectID": "51008586",
@@ -7,7 +7,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1566
+      "points": 1578
     },
     {
       "objectID": "51004044",
@@ -15,7 +15,15 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1317
+      "points": 1324
+    },
+    {
+      "objectID": "51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "points": 828
     },
     {
       "objectID": "50960304",
@@ -24,14 +32,6 @@
       "domain": "anthropic.com",
       "publishedAt": "2026-12-19T01:45:19.000Z",
       "points": 827
-    },
-    {
-      "objectID": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 819
     },
     {
       "objectID": "50983657",
@@ -63,7 +63,7 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 520
+      "points": 529
     },
     {
       "objectID": "51011848",
@@ -71,7 +71,7 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 498
+      "points": 504
     },
     {
       "objectID": "51026332",
@@ -79,7 +79,7 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 394
+      "points": 460
     },
     {
       "objectID": "50984235",
@@ -95,7 +95,15 @@
       "url": "https://yle.fi/a/74-20263893",
       "domain": "yle.fi",
       "publishedAt": "2026-12-23T14:00:19.000Z",
-      "points": 321
+      "points": 336
+    },
+    {
+      "objectID": "51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "domain": "vectorwire.ai",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "points": 296
     },
     {
       "objectID": "50970379",
@@ -111,7 +119,7 @@
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "domain": "skepticalscience.com",
       "publishedAt": "2026-12-22T21:02:33.000Z",
-      "points": 246
+      "points": 247
     },
     {
       "objectID": "50954030",
@@ -122,28 +130,28 @@
       "points": 201
     },
     {
-      "objectID": "50984133",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-21T01:45:19.000Z",
-      "points": 193
-    },
-    {
       "objectID": "51022760",
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 192
+      "points": 200
     },
     {
-      "objectID": "50935626",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "domain": "economist.com",
-      "publishedAt": "2026-12-17T13:40:46.000Z",
-      "points": 185
+      "objectID": "50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "points": 194
+    },
+    {
+      "objectID": "51028083",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "domain": "e2b.dev",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "points": 191
     },
     {
       "objectID": "50977135",
@@ -152,14 +160,6 @@
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-20T14:12:38.000Z",
       "points": 185
-    },
-    {
-      "objectID": "50956920",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "domain": "twitter.com",
-      "publishedAt": "2026-12-18T20:30:37.000Z",
-      "points": 162
     }
   ]
 }
