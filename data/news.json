@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T13:39:36.538Z",
+  "fetchedAt": "2026-12-25T22:49:25.585Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 1721
+      "points": 1889
     },
     {
       "objectID": "51008586",
@@ -15,7 +15,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1589
+      "points": 1591
     },
     {
       "objectID": "51004044",
@@ -23,7 +23,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1325
+      "points": 1326
     },
     {
       "objectID": "51036170",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1235
+      "points": 1267
     },
     {
       "objectID": "51016411",
@@ -39,7 +39,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 838
+      "points": 839
     },
     {
       "objectID": "50960304",
@@ -79,7 +79,7 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 505
+      "points": 506
     },
     {
       "objectID": "51026332",
@@ -87,7 +87,7 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 489
+      "points": 491
     },
     {
       "objectID": "51043148",
@@ -95,7 +95,7 @@
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 369
+      "points": 436
     },
     {
       "objectID": "51023153",
@@ -103,7 +103,7 @@
       "url": "https://yle.fi/a/74-20263893",
       "domain": "yle.fi",
       "publishedAt": "2026-12-23T14:00:19.000Z",
-      "points": 351
+      "points": 353
     },
     {
       "objectID": "50984235",
@@ -135,7 +135,7 @@
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "domain": "e2b.dev",
       "publishedAt": "2026-12-23T19:56:25.000Z",
-      "points": 216
+      "points": 217
     },
     {
       "objectID": "51022760",
@@ -143,15 +143,7 @@
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 211
-    },
-    {
-      "objectID": "50954030",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-18T16:59:32.000Z",
-      "points": 201
+      "points": 213
     },
     {
       "objectID": "50984133",
@@ -160,6 +152,14 @@
       "domain": "reuters.com",
       "publishedAt": "2026-12-21T01:45:19.000Z",
       "points": 194
+    },
+    {
+      "objectID": "51022204",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "domain": "wired.com",
+      "publishedAt": "2026-12-23T12:35:09.000Z",
+      "points": 191
     }
   ]
 }
