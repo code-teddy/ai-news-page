@@ -1,13 +1,21 @@
 {
-  "fetchedAt": "2026-12-25T05:54:45.210Z",
+  "fetchedAt": "2026-12-25T13:39:36.538Z",
   "stories": [
+    {
+      "objectID": "51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "domain": "semafor.com",
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "points": 1721
+    },
     {
       "objectID": "51008586",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1583
+      "points": 1589
     },
     {
       "objectID": "51004044",
@@ -18,20 +26,12 @@
       "points": 1325
     },
     {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 1310
-    },
-    {
       "objectID": "51036170",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1152
+      "points": 1235
     },
     {
       "objectID": "51016411",
@@ -39,7 +39,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 837
+      "points": 838
     },
     {
       "objectID": "50960304",
@@ -66,20 +66,12 @@
       "points": 569
     },
     {
-      "objectID": "50948647",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "domain": "hamel.dev",
-      "publishedAt": "2026-12-18T08:44:07.000Z",
-      "points": 551
-    },
-    {
       "objectID": "51020354",
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 534
+      "points": 537
     },
     {
       "objectID": "51011848",
@@ -95,7 +87,15 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 487
+      "points": 489
+    },
+    {
+      "objectID": "51043148",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "domain": "calif.io",
+      "publishedAt": "2026-12-24T21:42:31.000Z",
+      "points": 369
     },
     {
       "objectID": "51023153",
@@ -103,7 +103,7 @@
       "url": "https://yle.fi/a/74-20263893",
       "domain": "yle.fi",
       "publishedAt": "2026-12-23T14:00:19.000Z",
-      "points": 350
+      "points": 351
     },
     {
       "objectID": "50984235",
@@ -130,20 +130,12 @@
       "points": 247
     },
     {
-      "objectID": "51043148",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "domain": "calif.io",
-      "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 231
-    },
-    {
       "objectID": "51028083",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "domain": "e2b.dev",
       "publishedAt": "2026-12-23T19:56:25.000Z",
-      "points": 213
+      "points": 216
     },
     {
       "objectID": "51022760",
@@ -151,7 +143,7 @@
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 209
+      "points": 211
     },
     {
       "objectID": "50954030",
@@ -160,6 +152,14 @@
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-18T16:59:32.000Z",
       "points": 201
+    },
+    {
+      "objectID": "50984133",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "domain": "reuters.com",
+      "publishedAt": "2026-12-21T01:45:19.000Z",
+      "points": 194
     }
   ]
 }
