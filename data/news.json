@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T12:56:08.811Z",
+  "fetchedAt": "2026-12-26T21:45:09.565Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 1959
+      "points": 1995
     },
     {
       "objectID": "51008586",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1275
+      "points": 1281
     },
     {
       "objectID": "51016411",
@@ -50,6 +50,14 @@
       "points": 606
     },
     {
+      "objectID": "51062875",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "domain": "epoch.ai",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "points": 576
+    },
+    {
       "objectID": "50984048",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
@@ -63,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 537
+      "points": 539
     },
     {
       "objectID": "51011848",
@@ -71,7 +79,7 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 506
+      "points": 507
     },
     {
       "objectID": "51026332",
@@ -79,7 +87,7 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 493
+      "points": 494
     },
     {
       "objectID": "51043148",
@@ -87,7 +95,7 @@
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 446
+      "points": 453
     },
     {
       "objectID": "51023153",
@@ -106,14 +114,6 @@
       "points": 343
     },
     {
-      "objectID": "50970379",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "domain": "dumpclaude.com",
-      "publishedAt": "2026-12-19T21:29:21.000Z",
-      "points": 290
-    },
-    {
       "objectID": "51013474",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
@@ -127,7 +127,7 @@
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "domain": "e2b.dev",
       "publishedAt": "2026-12-23T19:56:25.000Z",
-      "points": 218
+      "points": 219
     },
     {
       "objectID": "51022760",
@@ -135,7 +135,7 @@
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 214
+      "points": 216
     },
     {
       "objectID": "51022204",
@@ -143,7 +143,7 @@
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "domain": "wired.com",
       "publishedAt": "2026-12-23T12:35:09.000Z",
-      "points": 194
+      "points": 195
     },
     {
       "objectID": "50984133",
