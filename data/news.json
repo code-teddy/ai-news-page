@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T13:07:53.481Z",
+  "fetchedAt": "2026-12-27T22:11:59.148Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1282
+      "points": 1284
     },
     {
       "objectID": "51062875",
@@ -39,7 +39,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1084
+      "points": 1163
     },
     {
       "objectID": "51016411",
@@ -71,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 540
+      "points": 541
     },
     {
       "objectID": "51011848",
@@ -87,7 +87,15 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 494
+      "points": 497
+    },
+    {
+      "objectID": "51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "domain": "nippon.com",
+      "publishedAt": "2026-12-27T09:16:39.000Z",
+      "points": 469
     },
     {
       "objectID": "51043148",
@@ -95,7 +103,7 @@
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 453
+      "points": 455
     },
     {
       "objectID": "51023153",
@@ -112,6 +120,14 @@
       "domain": "ey.com",
       "publishedAt": "2026-12-21T01:58:31.000Z",
       "points": 343
+    },
+    {
+      "objectID": "51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "domain": "epoch.ai",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "points": 305
     },
     {
       "objectID": "51013474",
@@ -135,7 +151,7 @@
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 216
+      "points": 218
     },
     {
       "objectID": "51063812",
@@ -143,23 +159,7 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 195
-    },
-    {
-      "objectID": "51022204",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "domain": "wired.com",
-      "publishedAt": "2026-12-23T12:35:09.000Z",
-      "points": 195
-    },
-    {
-      "objectID": "50984133",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "domain": "reuters.com",
-      "publishedAt": "2026-12-21T01:45:19.000Z",
-      "points": 194
+      "points": 211
     }
   ]
 }
