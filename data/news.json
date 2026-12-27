@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T05:38:20.125Z",
+  "fetchedAt": "2026-12-27T13:07:53.481Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 1998
+      "points": 2003
     },
     {
       "objectID": "51008586",
@@ -15,7 +15,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1593
+      "points": 1594
     },
     {
       "objectID": "51004044",
@@ -23,7 +23,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1332
+      "points": 1333
     },
     {
       "objectID": "51036170",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1281
+      "points": 1282
     },
     {
       "objectID": "51062875",
@@ -39,7 +39,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 912
+      "points": 1084
     },
     {
       "objectID": "51016411",
@@ -47,7 +47,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 839
+      "points": 841
     },
     {
       "objectID": "50983657",
@@ -71,7 +71,7 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 539
+      "points": 540
     },
     {
       "objectID": "51011848",
@@ -138,6 +138,14 @@
       "points": 216
     },
     {
+      "objectID": "51063812",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-26T17:23:59.000Z",
+      "points": 195
+    },
+    {
       "objectID": "51022204",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
@@ -152,14 +160,6 @@
       "domain": "reuters.com",
       "publishedAt": "2026-12-21T01:45:19.000Z",
       "points": 194
-    },
-    {
-      "objectID": "50977135",
-      "title": "Ask HN: Future of AI?",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-20T14:12:38.000Z",
-      "points": 186
     }
   ]
 }
