@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T06:16:52.663Z",
+  "fetchedAt": "2026-12-28T16:46:59.120Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 2006
+      "points": 2009
     },
     {
       "objectID": "51008586",
@@ -15,7 +15,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1595
+      "points": 1596
     },
     {
       "objectID": "51004044",
@@ -23,7 +23,7 @@
       "url": "https://news.ycombinator.com/item?id=51004044",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1333
+      "points": 1334
     },
     {
       "objectID": "51036170",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1285
+      "points": 1286
     },
     {
       "objectID": "51062875",
@@ -39,7 +39,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1179
+      "points": 1192
     },
     {
       "objectID": "51016411",
@@ -50,19 +50,19 @@
       "points": 841
     },
     {
-      "objectID": "51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 541
-    },
-    {
       "objectID": "51072023",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
+      "points": 557
+    },
+    {
+      "objectID": "51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
       "points": 541
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 497
+      "points": 498
     },
     {
       "objectID": "51043148",
@@ -87,7 +87,7 @@
       "url": "https://calif.io/research/airdrop",
       "domain": "calif.io",
       "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 455
+      "points": 456
     },
     {
       "objectID": "51073598",
@@ -95,7 +95,7 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "points": 390
+      "points": 424
     },
     {
       "objectID": "51023153",
@@ -106,12 +106,36 @@
       "points": 353
     },
     {
+      "objectID": "51086663",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "domain": "somebodygpt.com",
+      "publishedAt": "2026-12-28T12:39:41.000Z",
+      "points": 292
+    },
+    {
       "objectID": "51013474",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "domain": "skepticalscience.com",
       "publishedAt": "2026-12-22T21:02:33.000Z",
       "points": 247
+    },
+    {
+      "objectID": "51063812",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-26T17:23:59.000Z",
+      "points": 228
+    },
+    {
+      "objectID": "51077249",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "domain": "ft.com",
+      "publishedAt": "2026-12-27T19:28:49.000Z",
+      "points": 228
     },
     {
       "objectID": "51028083",
@@ -122,14 +146,6 @@
       "points": 220
     },
     {
-      "objectID": "51063812",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 219
-    },
-    {
       "objectID": "51022760",
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
@@ -138,28 +154,12 @@
       "points": 218
     },
     {
-      "objectID": "51077249",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "domain": "ft.com",
-      "publishedAt": "2026-12-27T19:28:49.000Z",
-      "points": 213
-    },
-    {
       "objectID": "51022204",
       "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "domain": "wired.com",
       "publishedAt": "2026-12-23T12:35:09.000Z",
       "points": 195
-    },
-    {
-      "objectID": "51070459",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "domain": "intel.com",
-      "publishedAt": "2026-12-27T04:46:00.000Z",
-      "points": 143
     }
   ]
 }
