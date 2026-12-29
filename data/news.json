@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T01:49:40.713Z",
+  "fetchedAt": "2026-12-29T14:57:06.843Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -15,15 +15,7 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "domain": "mistral.ai",
       "publishedAt": "2026-12-22T15:58:09.000Z",
-      "points": 1596
-    },
-    {
-      "objectID": "51004044",
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-22T09:36:14.000Z",
-      "points": 1334
+      "points": 1597
     },
     {
       "objectID": "51036170",
@@ -39,7 +31,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1201
+      "points": 1204
     },
     {
       "objectID": "51083354",
@@ -47,7 +39,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 889
+      "points": 1121
     },
     {
       "objectID": "51016411",
@@ -63,7 +55,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
-      "points": 568
+      "points": 571
     },
     {
       "objectID": "51020354",
@@ -87,7 +79,7 @@
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "domain": "adriankrebs.ch",
       "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 498
+      "points": 500
     },
     {
       "objectID": "51043148",
@@ -103,7 +95,15 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "points": 433
+      "points": 435
+    },
+    {
+      "objectID": "51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "domain": "emeraldbook.org",
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "points": 404
     },
     {
       "objectID": "51086663",
@@ -111,7 +111,15 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 378
+      "points": 393
+    },
+    {
+      "objectID": "51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "domain": "notebookcheck.net",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "points": 358
     },
     {
       "objectID": "51023153",
@@ -130,20 +138,20 @@
       "points": 247
     },
     {
-      "objectID": "51077249",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "domain": "ft.com",
-      "publishedAt": "2026-12-27T19:28:49.000Z",
-      "points": 236
-    },
-    {
       "objectID": "51063812",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 232
+      "points": 238
+    },
+    {
+      "objectID": "51077249",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "domain": "ft.com",
+      "publishedAt": "2026-12-27T19:28:49.000Z",
+      "points": 237
     },
     {
       "objectID": "51028083",
@@ -152,14 +160,6 @@
       "domain": "e2b.dev",
       "publishedAt": "2026-12-23T19:56:25.000Z",
       "points": 220
-    },
-    {
-      "objectID": "51022760",
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "domain": "fortressofdoors.com",
-      "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 219
     }
   ]
 }
