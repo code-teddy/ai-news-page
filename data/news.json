@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T16:46:59.120Z",
+  "fetchedAt": "2026-12-29T01:49:40.713Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 2009
+      "points": 2014
     },
     {
       "objectID": "51008586",
@@ -31,7 +31,7 @@
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1286
+      "points": 1287
     },
     {
       "objectID": "51062875",
@@ -39,7 +39,15 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1192
+      "points": 1201
+    },
+    {
+      "objectID": "51083354",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "domain": "apnews.com",
+      "publishedAt": "2026-12-28T07:39:31.000Z",
+      "points": 889
     },
     {
       "objectID": "51016411",
@@ -55,7 +63,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
-      "points": 557
+      "points": 568
     },
     {
       "objectID": "51020354",
@@ -71,7 +79,7 @@
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "domain": "humanparadox.org",
       "publishedAt": "2026-12-22T19:28:08.000Z",
-      "points": 507
+      "points": 508
     },
     {
       "objectID": "51026332",
@@ -95,7 +103,15 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "points": 424
+      "points": 433
+    },
+    {
+      "objectID": "51086663",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "domain": "somebodygpt.com",
+      "publishedAt": "2026-12-28T12:39:41.000Z",
+      "points": 378
     },
     {
       "objectID": "51023153",
@@ -106,14 +122,6 @@
       "points": 353
     },
     {
-      "objectID": "51086663",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "domain": "somebodygpt.com",
-      "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 292
-    },
-    {
       "objectID": "51013474",
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
@@ -122,20 +130,20 @@
       "points": 247
     },
     {
-      "objectID": "51063812",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 228
-    },
-    {
       "objectID": "51077249",
       "title": "AI debt insurance cost surges to record level",
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "domain": "ft.com",
       "publishedAt": "2026-12-27T19:28:49.000Z",
-      "points": 228
+      "points": 236
+    },
+    {
+      "objectID": "51063812",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-26T17:23:59.000Z",
+      "points": 232
     },
     {
       "objectID": "51028083",
@@ -151,15 +159,7 @@
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "domain": "fortressofdoors.com",
       "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 218
-    },
-    {
-      "objectID": "51022204",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "domain": "wired.com",
-      "publishedAt": "2026-12-23T12:35:09.000Z",
-      "points": 195
+      "points": 219
     }
   ]
 }
