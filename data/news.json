@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T06:12:43.290Z",
+  "fetchedAt": "2026-12-30T14:14:31.809Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -7,7 +7,7 @@
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "domain": "semafor.com",
       "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 2014
+      "points": 2015
     },
     {
       "objectID": "51036170",
@@ -23,7 +23,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1206
+      "points": 1207
     },
     {
       "objectID": "51083354",
@@ -31,7 +31,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1150
+      "points": 1153
     },
     {
       "objectID": "51102198",
@@ -39,7 +39,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 704
+      "points": 712
     },
     {
       "objectID": "51072023",
@@ -48,14 +48,6 @@
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
       "points": 580
-    },
-    {
-      "objectID": "51020354",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T08:57:45.000Z",
-      "points": 541
     },
     {
       "objectID": "51026332",
@@ -71,7 +63,7 @@
       "url": "https://emeraldbook.org/news/dec-2526-2/",
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 464
+      "points": 469
     },
     {
       "objectID": "51043148",
@@ -95,15 +87,7 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 399
-    },
-    {
-      "objectID": "51023153",
-      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-      "url": "https://yle.fi/a/74-20263893",
-      "domain": "yle.fi",
-      "publishedAt": "2026-12-23T14:00:19.000Z",
-      "points": 353
+      "points": 400
     },
     {
       "objectID": "51063812",
@@ -130,22 +114,6 @@
       "points": 221
     },
     {
-      "objectID": "51022760",
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "domain": "fortressofdoors.com",
-      "publishedAt": "2026-12-23T13:24:42.000Z",
-      "points": 219
-    },
-    {
-      "objectID": "51022204",
-      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "domain": "wired.com",
-      "publishedAt": "2026-12-23T12:35:09.000Z",
-      "points": 196
-    },
-    {
       "objectID": "51079804",
       "title": "AI in 2050: Three obsessions and a utopia",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -160,6 +128,38 @@
       "domain": "bleepingcomputer.com",
       "publishedAt": "2026-12-28T18:06:20.000Z",
       "points": 168
+    },
+    {
+      "objectID": "51065739",
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "domain": "bartkolendowski.com",
+      "publishedAt": "2026-12-26T19:49:28.000Z",
+      "points": 156
+    },
+    {
+      "objectID": "51102137",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "domain": "github.com",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "points": 156
+    },
+    {
+      "objectID": "51099528",
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "domain": "thereader.mitpress.mit.edu",
+      "publishedAt": "2026-12-29T05:47:47.000Z",
+      "points": 155
+    },
+    {
+      "objectID": "51070459",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "domain": "intel.com",
+      "publishedAt": "2026-12-27T04:46:00.000Z",
+      "points": 151
     }
   ]
 }
