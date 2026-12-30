@@ -1,21 +1,13 @@
 {
-  "fetchedAt": "2026-12-30T14:14:31.809Z",
+  "fetchedAt": "2026-12-30T23:35:10.634Z",
   "stories": [
-    {
-      "objectID": "51027595",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "domain": "semafor.com",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "points": 2015
-    },
     {
       "objectID": "51036170",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "domain": "vectorwire.ai",
       "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1287
+      "points": 1288
     },
     {
       "objectID": "51062875",
@@ -23,7 +15,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1207
+      "points": 1208
     },
     {
       "objectID": "51083354",
@@ -31,7 +23,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1153
+      "points": 1156
     },
     {
       "objectID": "51102198",
@@ -39,7 +31,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 712
+      "points": 721
     },
     {
       "objectID": "51072023",
@@ -50,20 +42,12 @@
       "points": 580
     },
     {
-      "objectID": "51026332",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "domain": "adriankrebs.ch",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
-      "points": 500
-    },
-    {
       "objectID": "51098769",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "url": "https://emeraldbook.org/news/dec-2526-2/",
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 469
+      "points": 474
     },
     {
       "objectID": "51043148",
@@ -79,7 +63,15 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "points": 437
+      "points": 438
+    },
+    {
+      "objectID": "51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "domain": "nytimes.com",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "points": 407
     },
     {
       "objectID": "51086663",
@@ -87,7 +79,7 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 400
+      "points": 401
     },
     {
       "objectID": "51063812",
@@ -106,12 +98,12 @@
       "points": 238
     },
     {
-      "objectID": "51028083",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "domain": "e2b.dev",
-      "publishedAt": "2026-12-23T19:56:25.000Z",
-      "points": 221
+      "objectID": "51102137",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "domain": "github.com",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "points": 189
     },
     {
       "objectID": "51079804",
@@ -119,7 +111,7 @@
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
       "domain": "royalsociety.org",
       "publishedAt": "2026-12-28T00:19:36.000Z",
-      "points": 186
+      "points": 187
     },
     {
       "objectID": "51091536",
@@ -130,19 +122,19 @@
       "points": 168
     },
     {
+      "objectID": "51123733",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "domain": "natesilver.net",
+      "publishedAt": "2026-12-30T20:14:05.000Z",
+      "points": 159
+    },
+    {
       "objectID": "51065739",
       "title": "Biology won't fall to AI the way math did",
       "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
       "domain": "bartkolendowski.com",
       "publishedAt": "2026-12-26T19:49:28.000Z",
-      "points": 156
-    },
-    {
-      "objectID": "51102137",
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "domain": "github.com",
-      "publishedAt": "2026-12-29T11:30:35.000Z",
       "points": 156
     },
     {
@@ -160,6 +152,14 @@
       "domain": "intel.com",
       "publishedAt": "2026-12-27T04:46:00.000Z",
       "points": 151
+    },
+    {
+      "objectID": "51039208",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2026-12-24T15:58:39.000Z",
+      "points": 137
     }
   ]
 }
