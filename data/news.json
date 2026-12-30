@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T23:31:20.998Z",
+  "fetchedAt": "2026-12-30T06:12:43.290Z",
   "stories": [
     {
       "objectID": "51027595",
@@ -23,7 +23,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-26T16:19:19.000Z",
-      "points": 1205
+      "points": 1206
     },
     {
       "objectID": "51083354",
@@ -31,15 +31,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1144
-    },
-    {
-      "objectID": "51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
-      "points": 841
+      "points": 1150
     },
     {
       "objectID": "51102198",
@@ -47,7 +39,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 683
+      "points": 704
     },
     {
       "objectID": "51072023",
@@ -55,7 +47,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
-      "points": 576
+      "points": 580
     },
     {
       "objectID": "51020354",
@@ -74,6 +66,14 @@
       "points": 500
     },
     {
+      "objectID": "51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "domain": "emeraldbook.org",
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "points": 464
+    },
+    {
       "objectID": "51043148",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
@@ -82,20 +82,12 @@
       "points": 456
     },
     {
-      "objectID": "51098769",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "domain": "emeraldbook.org",
-      "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 455
-    },
-    {
       "objectID": "51073598",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
-      "points": 435
+      "points": 437
     },
     {
       "objectID": "51086663",
@@ -103,7 +95,7 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 398
+      "points": 399
     },
     {
       "objectID": "51023153",
@@ -119,7 +111,7 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 240
+      "points": 241
     },
     {
       "objectID": "51077249",
@@ -160,6 +152,14 @@
       "domain": "royalsociety.org",
       "publishedAt": "2026-12-28T00:19:36.000Z",
       "points": 186
+    },
+    {
+      "objectID": "51091536",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "domain": "bleepingcomputer.com",
+      "publishedAt": "2026-12-28T18:06:20.000Z",
+      "points": 168
     }
   ]
 }
