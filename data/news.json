@@ -1,14 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T06:11:31.416Z",
+  "fetchedAt": "2026-12-31T14:26:34.490Z",
   "stories": [
-    {
-      "objectID": "51036170",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "domain": "vectorwire.ai",
-      "publishedAt": "2026-12-24T11:33:09.000Z",
-      "points": 1288
-    },
     {
       "objectID": "51062875",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -23,7 +15,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1156
+      "points": 1157
     },
     {
       "objectID": "51102198",
@@ -31,7 +23,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 722
+      "points": 725
     },
     {
       "objectID": "51072023",
@@ -47,7 +39,7 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "domain": "nytimes.com",
       "publishedAt": "2026-12-30T18:09:34.000Z",
-      "points": 498
+      "points": 542
     },
     {
       "objectID": "51098769",
@@ -82,6 +74,14 @@
       "points": 401
     },
     {
+      "objectID": "51130327",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "points": 308
+    },
+    {
       "objectID": "51063812",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
@@ -95,7 +95,15 @@
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "domain": "ft.com",
       "publishedAt": "2026-12-27T19:28:49.000Z",
-      "points": 238
+      "points": 239
+    },
+    {
+      "objectID": "51123733",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "domain": "natesilver.net",
+      "publishedAt": "2026-12-30T20:14:05.000Z",
+      "points": 195
     },
     {
       "objectID": "51102137",
@@ -103,7 +111,7 @@
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 191
+      "points": 195
     },
     {
       "objectID": "51079804",
@@ -112,14 +120,6 @@
       "domain": "royalsociety.org",
       "publishedAt": "2026-12-28T00:19:36.000Z",
       "points": 187
-    },
-    {
-      "objectID": "51123733",
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "domain": "natesilver.net",
-      "publishedAt": "2026-12-30T20:14:05.000Z",
-      "points": 185
     },
     {
       "objectID": "51091536",
@@ -146,20 +146,20 @@
       "points": 156
     },
     {
+      "objectID": "51129875",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "points": 153
+    },
+    {
       "objectID": "51070459",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "domain": "intel.com",
       "publishedAt": "2026-12-27T04:46:00.000Z",
       "points": 151
-    },
-    {
-      "objectID": "51039208",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2026-12-24T15:58:39.000Z",
-      "points": 137
     }
   ]
 }
