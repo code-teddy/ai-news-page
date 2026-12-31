@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T14:26:34.490Z",
+  "fetchedAt": "2026-12-31T23:30:55.760Z",
   "stories": [
     {
       "objectID": "51062875",
@@ -23,7 +23,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 725
+      "points": 726
     },
     {
       "objectID": "51072023",
@@ -39,7 +39,15 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "domain": "nytimes.com",
       "publishedAt": "2026-12-30T18:09:34.000Z",
-      "points": 542
+      "points": 559
+    },
+    {
+      "objectID": "51130327",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "domain": "tamilguardian.com",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "points": 487
     },
     {
       "objectID": "51098769",
@@ -48,14 +56,6 @@
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
       "points": 474
-    },
-    {
-      "objectID": "51043148",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "domain": "calif.io",
-      "publishedAt": "2026-12-24T21:42:31.000Z",
-      "points": 456
     },
     {
       "objectID": "51073598",
@@ -71,15 +71,7 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 401
-    },
-    {
-      "objectID": "51130327",
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "domain": "tamilguardian.com",
-      "publishedAt": "2026-12-31T09:16:33.000Z",
-      "points": 308
+      "points": 402
     },
     {
       "objectID": "51063812",
@@ -87,7 +79,7 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "domain": "news.ycombinator.com",
       "publishedAt": "2026-12-26T17:23:59.000Z",
-      "points": 241
+      "points": 242
     },
     {
       "objectID": "51077249",
@@ -98,20 +90,20 @@
       "points": 239
     },
     {
-      "objectID": "51123733",
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "domain": "natesilver.net",
-      "publishedAt": "2026-12-30T20:14:05.000Z",
-      "points": 195
-    },
-    {
       "objectID": "51102137",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 195
+      "points": 201
+    },
+    {
+      "objectID": "51123733",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "domain": "natesilver.net",
+      "publishedAt": "2026-12-30T20:14:05.000Z",
+      "points": 200
     },
     {
       "objectID": "51079804",
@@ -120,6 +112,14 @@
       "domain": "royalsociety.org",
       "publishedAt": "2026-12-28T00:19:36.000Z",
       "points": 187
+    },
+    {
+      "objectID": "51129875",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "points": 184
     },
     {
       "objectID": "51091536",
@@ -146,20 +146,20 @@
       "points": 156
     },
     {
-      "objectID": "51129875",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "domain": "reclaimthenet.org",
-      "publishedAt": "2026-12-31T08:00:01.000Z",
-      "points": 153
-    },
-    {
       "objectID": "51070459",
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "domain": "intel.com",
       "publishedAt": "2026-12-27T04:46:00.000Z",
       "points": 151
+    },
+    {
+      "objectID": "51068225",
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "domain": "biometricupdate.com",
+      "publishedAt": "2026-12-26T23:38:35.000Z",
+      "points": 137
     }
   ]
 }
