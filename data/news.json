@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T23:30:55.760Z",
+  "fetchedAt": "2027-01-01T06:45:43.694Z",
   "stories": [
     {
       "objectID": "51062875",
@@ -15,7 +15,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1157
+      "points": 1158
     },
     {
       "objectID": "51102198",
@@ -39,7 +39,7 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "domain": "nytimes.com",
       "publishedAt": "2026-12-30T18:09:34.000Z",
-      "points": 559
+      "points": 562
     },
     {
       "objectID": "51130327",
@@ -47,7 +47,7 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "domain": "tamilguardian.com",
       "publishedAt": "2026-12-31T09:16:33.000Z",
-      "points": 487
+      "points": 507
     },
     {
       "objectID": "51098769",
@@ -55,7 +55,7 @@
       "url": "https://emeraldbook.org/news/dec-2526-2/",
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 474
+      "points": 476
     },
     {
       "objectID": "51073598",
@@ -71,7 +71,7 @@
       "url": "https://somebodygpt.com/",
       "domain": "somebodygpt.com",
       "publishedAt": "2026-12-28T12:39:41.000Z",
-      "points": 402
+      "points": 403
     },
     {
       "objectID": "51063812",
@@ -95,7 +95,7 @@
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 201
+      "points": 202
     },
     {
       "objectID": "51123733",
@@ -106,6 +106,14 @@
       "points": 200
     },
     {
+      "objectID": "51129875",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "domain": "reclaimthenet.org",
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "points": 190
+    },
+    {
       "objectID": "51079804",
       "title": "AI in 2050: Three obsessions and a utopia",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
@@ -114,12 +122,12 @@
       "points": 187
     },
     {
-      "objectID": "51129875",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "domain": "reclaimthenet.org",
-      "publishedAt": "2026-12-31T08:00:01.000Z",
-      "points": 184
+      "objectID": "51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "domain": "science.org",
+      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "points": 176
     },
     {
       "objectID": "51091536",
@@ -146,20 +154,12 @@
       "points": 156
     },
     {
-      "objectID": "51070459",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "domain": "intel.com",
-      "publishedAt": "2026-12-27T04:46:00.000Z",
-      "points": 151
-    },
-    {
-      "objectID": "51068225",
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "domain": "biometricupdate.com",
-      "publishedAt": "2026-12-26T23:38:35.000Z",
-      "points": 137
+      "objectID": "51141318",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "domain": "broligarchy.substack.com",
+      "publishedAt": "2027-01-01T01:20:18.000Z",
+      "points": 156
     }
   ]
 }
