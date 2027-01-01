@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:45:43.694Z",
+  "fetchedAt": "2027-01-01T19:47:31.965Z",
   "stories": [
     {
       "objectID": "51062875",
@@ -23,7 +23,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 726
+      "points": 727
     },
     {
       "objectID": "51072023",
@@ -31,7 +31,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
-      "points": 580
+      "points": 581
     },
     {
       "objectID": "51121955",
@@ -39,7 +39,7 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "domain": "nytimes.com",
       "publishedAt": "2026-12-30T18:09:34.000Z",
-      "points": 562
+      "points": 569
     },
     {
       "objectID": "51130327",
@@ -47,7 +47,7 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "domain": "tamilguardian.com",
       "publishedAt": "2026-12-31T09:16:33.000Z",
-      "points": 507
+      "points": 527
     },
     {
       "objectID": "51098769",
@@ -55,7 +55,7 @@
       "url": "https://emeraldbook.org/news/dec-2526-2/",
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 476
+      "points": 478
     },
     {
       "objectID": "51073598",
@@ -74,6 +74,14 @@
       "points": 403
     },
     {
+      "objectID": "51147543",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "domain": "thereader.mitpress.mit.edu",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "points": 362
+    },
+    {
       "objectID": "51063812",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
@@ -90,12 +98,20 @@
       "points": 239
     },
     {
+      "objectID": "51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "domain": "science.org",
+      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "points": 208
+    },
+    {
       "objectID": "51102137",
       "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 202
+      "points": 203
     },
     {
       "objectID": "51123733",
@@ -103,7 +119,7 @@
       "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "domain": "natesilver.net",
       "publishedAt": "2026-12-30T20:14:05.000Z",
-      "points": 200
+      "points": 201
     },
     {
       "objectID": "51129875",
@@ -111,7 +127,15 @@
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "domain": "reclaimthenet.org",
       "publishedAt": "2026-12-31T08:00:01.000Z",
-      "points": 190
+      "points": 194
+    },
+    {
+      "objectID": "51141318",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "domain": "broligarchy.substack.com",
+      "publishedAt": "2027-01-01T01:20:18.000Z",
+      "points": 188
     },
     {
       "objectID": "51079804",
@@ -122,44 +146,20 @@
       "points": 187
     },
     {
-      "objectID": "51139415",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "domain": "science.org",
-      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "objectID": "51147905",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "domain": "timjansen.id",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "points": 183
+    },
+    {
+      "objectID": "51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
       "points": 176
-    },
-    {
-      "objectID": "51091536",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "domain": "bleepingcomputer.com",
-      "publishedAt": "2026-12-28T18:06:20.000Z",
-      "points": 168
-    },
-    {
-      "objectID": "51065739",
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "domain": "bartkolendowski.com",
-      "publishedAt": "2026-12-26T19:49:28.000Z",
-      "points": 156
-    },
-    {
-      "objectID": "51099528",
-      "title": "AI is making everything sound the same",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "domain": "thereader.mitpress.mit.edu",
-      "publishedAt": "2026-12-29T05:47:47.000Z",
-      "points": 156
-    },
-    {
-      "objectID": "51141318",
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "domain": "broligarchy.substack.com",
-      "publishedAt": "2027-01-01T01:20:18.000Z",
-      "points": 156
     }
   ]
 }
