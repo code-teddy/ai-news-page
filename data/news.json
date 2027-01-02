@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T19:47:31.965Z",
+  "fetchedAt": "2027-01-02T06:01:11.759Z",
   "stories": [
     {
       "objectID": "51062875",
@@ -15,7 +15,7 @@
       "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "domain": "apnews.com",
       "publishedAt": "2026-12-28T07:39:31.000Z",
-      "points": 1158
+      "points": 1160
     },
     {
       "objectID": "51102198",
@@ -23,7 +23,7 @@
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "domain": "notebookcheck.net",
       "publishedAt": "2026-12-29T11:37:46.000Z",
-      "points": 727
+      "points": 729
     },
     {
       "objectID": "51072023",
@@ -39,7 +39,7 @@
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "domain": "nytimes.com",
       "publishedAt": "2026-12-30T18:09:34.000Z",
-      "points": 569
+      "points": 571
     },
     {
       "objectID": "51130327",
@@ -47,7 +47,15 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "domain": "tamilguardian.com",
       "publishedAt": "2026-12-31T09:16:33.000Z",
-      "points": 527
+      "points": 530
+    },
+    {
+      "objectID": "51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
+      "points": 485
     },
     {
       "objectID": "51098769",
@@ -58,12 +66,28 @@
       "points": 478
     },
     {
+      "objectID": "51147543",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "domain": "thereader.mitpress.mit.edu",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "points": 446
+    },
+    {
       "objectID": "51073598",
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "domain": "epoch.ai",
       "publishedAt": "2026-12-27T13:29:24.000Z",
       "points": 438
+    },
+    {
+      "objectID": "51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "points": 437
     },
     {
       "objectID": "51086663",
@@ -74,12 +98,12 @@
       "points": 403
     },
     {
-      "objectID": "51147543",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "domain": "thereader.mitpress.mit.edu",
-      "publishedAt": "2027-01-01T15:04:49.000Z",
-      "points": 362
+      "objectID": "51147905",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "domain": "timjansen.id",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "points": 344
     },
     {
       "objectID": "51063812",
@@ -103,7 +127,7 @@
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "domain": "science.org",
       "publishedAt": "2026-12-31T22:05:10.000Z",
-      "points": 208
+      "points": 212
     },
     {
       "objectID": "51102137",
@@ -111,7 +135,7 @@
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 203
+      "points": 205
     },
     {
       "objectID": "51123733",
@@ -135,31 +159,7 @@
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "domain": "broligarchy.substack.com",
       "publishedAt": "2027-01-01T01:20:18.000Z",
-      "points": 188
-    },
-    {
-      "objectID": "51079804",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "domain": "royalsociety.org",
-      "publishedAt": "2026-12-28T00:19:36.000Z",
-      "points": 187
-    },
-    {
-      "objectID": "51147905",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "domain": "timjansen.id",
-      "publishedAt": "2027-01-01T15:42:20.000Z",
-      "points": 183
-    },
-    {
-      "objectID": "51146328",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2027-01-01T13:04:49.000Z",
-      "points": 176
+      "points": 194
     }
   ]
 }
