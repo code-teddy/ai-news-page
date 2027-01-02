@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:01:11.759Z",
+  "fetchedAt": "2027-01-02T13:36:37.628Z",
   "stories": [
     {
       "objectID": "51062875",
@@ -26,12 +26,28 @@
       "points": 729
     },
     {
+      "objectID": "51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "points": 626
+    },
+    {
       "objectID": "51072023",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
       "domain": "nippon.com",
       "publishedAt": "2026-12-27T09:16:39.000Z",
       "points": 581
+    },
+    {
+      "objectID": "51146328",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "domain": "news.ycombinator.com",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
+      "points": 580
     },
     {
       "objectID": "51121955",
@@ -47,15 +63,7 @@
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "domain": "tamilguardian.com",
       "publishedAt": "2026-12-31T09:16:33.000Z",
-      "points": 530
-    },
-    {
-      "objectID": "51146328",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2027-01-01T13:04:49.000Z",
-      "points": 485
+      "points": 535
     },
     {
       "objectID": "51098769",
@@ -63,7 +71,7 @@
       "url": "https://emeraldbook.org/news/dec-2526-2/",
       "domain": "emeraldbook.org",
       "publishedAt": "2026-12-29T04:13:21.000Z",
-      "points": 478
+      "points": 479
     },
     {
       "objectID": "51147543",
@@ -71,7 +79,7 @@
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "domain": "thereader.mitpress.mit.edu",
       "publishedAt": "2027-01-01T15:04:49.000Z",
-      "points": 446
+      "points": 462
     },
     {
       "objectID": "51073598",
@@ -82,12 +90,12 @@
       "points": 438
     },
     {
-      "objectID": "51147014",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "domain": "news.ycombinator.com",
-      "publishedAt": "2027-01-01T14:12:19.000Z",
-      "points": 437
+      "objectID": "51147905",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "domain": "timjansen.id",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "points": 418
     },
     {
       "objectID": "51086663",
@@ -98,12 +106,12 @@
       "points": 403
     },
     {
-      "objectID": "51147905",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "domain": "timjansen.id",
-      "publishedAt": "2027-01-01T15:42:20.000Z",
-      "points": 344
+      "objectID": "51152038",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "domain": "arxiv.org",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "points": 266
     },
     {
       "objectID": "51063812",
@@ -127,7 +135,7 @@
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "domain": "science.org",
       "publishedAt": "2026-12-31T22:05:10.000Z",
-      "points": 212
+      "points": 215
     },
     {
       "objectID": "51102137",
@@ -135,7 +143,7 @@
       "url": "https://github.com/colombo-77/trapman",
       "domain": "github.com",
       "publishedAt": "2026-12-29T11:30:35.000Z",
-      "points": 205
+      "points": 207
     },
     {
       "objectID": "51123733",
@@ -146,20 +154,12 @@
       "points": 201
     },
     {
-      "objectID": "51129875",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "domain": "reclaimthenet.org",
-      "publishedAt": "2026-12-31T08:00:01.000Z",
-      "points": 194
-    },
-    {
       "objectID": "51141318",
       "title": "AI isn't out of control. Its CEOs are",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "domain": "broligarchy.substack.com",
       "publishedAt": "2027-01-01T01:20:18.000Z",
-      "points": 194
+      "points": 196
     }
   ]
 }
